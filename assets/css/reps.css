@@ -1,0 +1,116 @@
+/**
+ * OFB Core — Rep ordering, structure.
+ *
+ * Layout and state only, with one deliberate exception noted below. The
+ * colours live in reps-skin.css, which is dropped when the skin is switched
+ * off.
+ */
+
+/*
+ * The banner is the one thing in this plugin that is allowed to shout. A rep
+ * who forgets they are switched puts an order on the wrong account, so it sits
+ * above everything, on every page, and carries its own way out.
+ *
+ * Its visibility is a safety mechanism, not a visual opinion, so a minimum
+ * treatment stays here rather than moving to the skin: switching the skin off
+ * must not be able to make the banner disappear into the page. `Mark` and
+ * `MarkText` are the CSS system colours for highlighted text — they are
+ * guaranteed to contrast with each other and they follow the reader's light or
+ * dark preference, so the floor works under any theme. reps-skin.css paints
+ * the branded amber over the top.
+ */
+.ofbcore-acting-banner {
+	position: sticky;
+	top: 0;
+	z-index: 9999;
+	padding: 0.6rem 1rem;
+	font-size: 0.95rem;
+	color: MarkText;
+	background: Mark;
+	border-block-end: 2px solid currentColor;
+}
+
+.ofbcore-acting-banner__inner {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1rem;
+	align-items: center;
+	justify-content: space-between;
+	max-width: var( --ofbcore-banner-max, 72rem );
+	margin-inline: auto;
+}
+
+.ofbcore-acting-banner__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	align-items: center;
+}
+
+.ofbcore-acting-banner__actions form {
+	margin: 0;
+}
+
+.ofbcore-acting-banner__actions button {
+	padding: 0.2rem 0.7rem;
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: 1px solid currentColor;
+	cursor: pointer;
+}
+
+/* The switcher screen. */
+
+.ofbcore-rep-switcher {
+	--ofbcore-stack-gap: 1.5rem;
+}
+
+.ofbcore-rep-switcher h3,
+.ofbcore-rep-switcher h4 {
+	margin-block-start: 0;
+}
+
+.ofbcore-rep-switcher__search input[type="search"] {
+	min-width: 16rem;
+}
+
+.ofbcore-rep-switcher__list {
+	margin-block: 1rem 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ofbcore-rep-switcher__item {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1rem;
+	align-items: center;
+	justify-content: space-between;
+	padding-block: 0.6rem;
+}
+
+.ofbcore-rep-switcher__item form {
+	margin: 0;
+}
+
+.ofbcore-rep-switcher__name {
+	display: flex;
+	flex-direction: column;
+}
+
+.ofbcore-rep-switcher__item.is-current {
+	font-weight: 600;
+}
+
+.ofbcore-rep-switcher__can,
+.ofbcore-rep-switcher__cannot {
+	margin-block: 0.5rem;
+	padding-inline-start: 1.2rem;
+}
+
+/* The attribution block on the admin order screen. */
+
+.ofbcore-attribution {
+	padding: 0.6rem 0.8rem;
+}

@@ -1,0 +1,59 @@
+/**
+ * OFB Core — Catalogue documents, structure.
+ *
+ * Layout and state only. Nothing here expresses a visual opinion, so this file
+ * is safe to keep loading under a theme that styles OFB Core itself. The
+ * colours, borders and radii live in catalog-skin.css.
+ */
+
+.ofbcore-documents {
+	margin-block: 2rem;
+}
+
+.ofbcore-documents__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ofbcore-documents__item {
+	display: flex;
+	gap: 0.9rem;
+	align-items: baseline;
+	padding-block: 0.75rem;
+}
+
+/*
+ * A short file-type badge rather than an icon font: it needs no asset, it reads
+ * correctly to a screen reader when hidden and to everyone else when not, and
+ * "DXF" tells a draughtsman more than a generic document glyph would.
+ */
+.ofbcore-documents__kind {
+	flex: 0 0 auto;
+	min-width: 3.1rem;
+	padding: 0.15rem 0.4rem;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-align: center;
+}
+
+.ofbcore-documents__body {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.15rem 0.7rem;
+	align-items: baseline;
+}
+
+.ofbcore-documents__meta {
+	font-size: 0.85em;
+}
+
+.ofbcore-documents__reason {
+	flex-basis: 100%;
+	font-size: 0.9em;
+}
+
+.ofbcore-documents__prompt {
+	margin-block-start: 1rem;
+}

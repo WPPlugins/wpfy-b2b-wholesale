@@ -1,0 +1,75 @@
+/**
+ * OFB Core — structural styles.
+ *
+ * Layout and state that a feature needs in order to function: things that, if
+ * removed, would leave a control unusable rather than merely unstyled. This
+ * file is always loaded while a module is active and is not intended to be
+ * dequeued.
+ *
+ * Presentation — colour, type, spacing scale — lives in ofb-core-skin.css and
+ * is removable in one filter.
+ */
+
+/* Layout primitives. */
+
+.ofbcore-stack > * + * {
+	margin-block-start: var( --ofbcore-stack-gap, 1rem );
+}
+
+.ofbcore-cluster {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var( --ofbcore-cluster-gap, 0.5rem );
+}
+
+.ofbcore-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( var( --ofbcore-grid-min, 16rem ), 1fr ) );
+	gap: var( --ofbcore-grid-gap, 1rem );
+}
+
+/* Tables need to survive a narrow viewport without breaking the page. */
+
+.ofbcore-table-wrap {
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+.ofbcore-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+/* State. */
+
+.ofbcore-is-hidden {
+	display: none !important;
+}
+
+.ofbcore-is-busy {
+	pointer-events: none;
+	opacity: 0.6;
+}
+
+/*
+ * Visually hidden, still announced. Used for labels that are obvious sighted
+ * but not to a screen reader.
+ */
+.ofbcore-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect( 0, 0, 0, 0 );
+	white-space: nowrap;
+	border: 0;
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.ofbcore-is-busy {
+		transition: none;
+	}
+}

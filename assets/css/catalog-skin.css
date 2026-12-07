@@ -1,0 +1,47 @@
+/**
+ * OFB Core — Catalogue documents, skin.
+ *
+ * Every visual opinion this module holds. Dropped entirely when "Load OFB
+ * Core's own styles" is unticked, or when a theme filters
+ * `ofbcore_enqueue_skin` off, leaving catalog.css to carry layout alone.
+ *
+ * No fallback values here. The properties are defined in ofb-core-skin.css,
+ * which always loads alongside this file, and a theme that overrides them
+ * wins. Repeating the hex here is what used to make unticking the setting
+ * look like it did nothing.
+ */
+
+.ofbcore-documents__list {
+	border-block-start: 1px solid var( --ofbcore-color-border );
+}
+
+.ofbcore-documents__item {
+	border-block-end: 1px solid var( --ofbcore-color-border );
+}
+
+.ofbcore-documents__kind {
+	color: var( --ofbcore-color-text-muted );
+	background: var( --ofbcore-color-surface-sunken );
+	border: 1px solid var( --ofbcore-color-border );
+	border-radius: var( --ofbcore-radius );
+}
+
+.ofbcore-documents__meta {
+	color: var( --ofbcore-color-text-muted );
+}
+
+/*
+ * A locked row is muted, not struck through or reddened. It is not an error and
+ * not a refusal — it is a document the visitor could have, one account away.
+ */
+.ofbcore-documents__item.is-locked .ofbcore-documents__kind {
+	opacity: 0.55;
+}
+
+.ofbcore-documents__title {
+	color: var( --ofbcore-color-text-muted );
+}
+
+.ofbcore-documents__reason {
+	color: var( --ofbcore-color-text-muted );
+}

@@ -1,0 +1,29 @@
+/**
+ * OFB Core — Quotes, skin.
+ *
+ * Every visual opinion this module holds. Dropped entirely when "Load OFB
+ * Core's own styles" is unticked, leaving quotes.css to carry layout alone.
+ * The properties come from ofb-core-skin.css; no fallbacks here on purpose.
+ */
+
+.ofbcore-basket-link__count {
+	color: var( --ofbcore-color-accent-contrast );
+	background: var( --ofbcore-color-accent );
+	border-radius: 999px;
+}
+
+.ofbcore-quote__decision form + form {
+	border-block-start: 1px solid var( --ofbcore-color-border );
+}
+
+/*
+ * Quote statuses share one vocabulary across the plugin: warning for anything
+ * waiting on someone, accent for live, success for settled, muted for closed.
+ */
+
+.ofbcore-status--requested { color: var( --ofbcore-color-warning ); }
+.ofbcore-status--quoted    { color: var( --ofbcore-color-accent ); }
+.ofbcore-status--accepted,
+.ofbcore-status--ordered   { color: var( --ofbcore-color-success ); }
+.ofbcore-status--declined,
+.ofbcore-status--expired   { color: var( --ofbcore-color-text-muted ); }

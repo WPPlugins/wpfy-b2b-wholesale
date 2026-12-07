@@ -1,0 +1,4121 @@
+# Copyright (C) 2026 Akramul Hasan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: wpfy B2B Wholesale for WooCommerce 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpfy-b2b-wholesale\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T04:38:02+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wpfy-b2b-wholesale\n"
+
+#. Plugin Name of the plugin
+#: wpfy-b2b-wholesale.php
+msgid "wpfy B2B Wholesale for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wpfy-b2b-wholesale.php
+msgid "https://akramul.net/wpfy-b2b-wholesale"
+msgstr ""
+
+#. Description of the plugin
+#: wpfy-b2b-wholesale.php
+msgid "Companies-first B2B commerce foundation for WooCommerce. Modular chassis for companies, pricing, quotes, net terms and rep ordering."
+msgstr ""
+
+#. Author of the plugin
+#: wpfy-b2b-wholesale.php
+msgid "Akramul Hasan"
+msgstr ""
+
+#. Author URI of the plugin
+#: wpfy-b2b-wholesale.php
+msgid "https://akramul.net/"
+msgstr ""
+
+#. translators: %s: site name.
+#: src/Accounts/AccountMailer.php:48
+#, php-format
+msgid "We have received your account application for %s"
+msgstr ""
+
+#. translators: %s: company name.
+#: src/Accounts/AccountMailer.php:72
+#, php-format
+msgid "%s has been approved"
+msgstr ""
+
+#. translators: %s: site name.
+#: src/Accounts/AccountMailer.php:98
+#, php-format
+msgid "About your account application for %s"
+msgstr ""
+
+#. translators: %s: company name.
+#: src/Accounts/AccountMailer.php:128
+#, php-format
+msgid "New company registration: %s"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:88
+msgid "Accounts and registration"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:95
+msgid "Lets a company register for an account, holds it until someone approves it, and stops it ordering in the meantime."
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:140
+msgid "Customer (pending approval)"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:166
+msgid "Company registration"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:167
+msgid "These apply to someone registering a new company. A person invited into a company that already exists never sees any of it."
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:172
+msgid "Require a tax or VAT number"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:173
+msgid "Turn this off if you trade with companies that will not have one."
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:179
+msgid "Approve new companies automatically"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:180
+msgid "Off by default. With this on, anyone who fills in the form can order immediately and on your terms — only use it if something else is vetting them."
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:187
+#: src/Quotes/QuotesModule.php:252
+msgid "Notifications"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:188
+msgid "The applicant is always told when their registration is received, approved or rejected."
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:193
+msgid "Email the shop when a company registers"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:194
+msgid "Otherwise nothing tells you a registration is waiting."
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:200
+#: src/Quotes/QuotesModule.php:265
+msgid "Send those to"
+msgstr ""
+
+#: src/Accounts/AccountsModule.php:201
+#: src/Quotes/QuotesModule.php:266
+msgid "Leave empty to use the site’s own admin address."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:68
+msgid "Registrations"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:79
+#: src/Accounts/Admin/RegistrationsScreen.php:126
+msgid "Company registrations"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:105
+#: src/Accounts/Admin/RegistrationsScreen.php:309
+msgid "You do not have permission to review registrations."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:135
+msgid "Nothing is waiting for review."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:136
+msgid "Nothing here."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:226
+msgid "Applied"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:227
+#: src/Companies/Admin/CompanyEditScreen.php:126
+#: templates/company/details.php:46
+#: templates/emails/registration-received.php:57
+msgid "Tax / VAT number"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:227
+#: templates/emails/registration-admin-notice.php:39
+msgid "Not given"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:230
+#: templates/emails/registration-admin-notice.php:42
+msgid "Applicant"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:234
+#: src/NetTerms/Admin/AccountsAdmin.php:362
+msgid "Notes"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:246
+msgid "Open the full company record"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:265
+msgid "Approve"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:277
+msgid "Reason for rejecting"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:278
+msgid "We could not verify the VAT number you gave us."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:279
+msgid "Sent to the applicant, and kept on the account."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:282
+msgid "Reject"
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:330
+#: src/Companies/Admin/CompanyAdmin.php:440
+#: src/Companies/Frontend/MyCompanyPage.php:293
+msgid "That action is not recognised."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:339
+msgid "Approved. The company can order now, and has been told."
+msgstr ""
+
+#: src/Accounts/Admin/RegistrationsScreen.php:340
+msgid "Rejected. The applicant has been told, with your reason."
+msgstr ""
+
+#: src/Accounts/ApprovalManager.php:52
+#: src/Accounts/ApprovalManager.php:117
+#: src/Companies/Admin/CompanyAdmin.php:211
+#: src/Companies/Admin/CompanyAdmin.php:273
+#: src/Companies/Admin/CompanyEditScreen.php:49
+#: src/Companies/Admin/CompanyMembersScreen.php:45
+#: src/Companies/CompanyManager.php:112
+#: src/Companies/CompanyManager.php:177
+#: src/Companies/CompanyManager.php:227
+#: src/Companies/CompanyManager.php:397
+#: src/Companies/CompanyManager.php:488
+#: src/NetTerms/Admin/AccountsAdmin.php:242
+#: src/NetTerms/CreditAccount.php:256
+msgid "That company no longer exists."
+msgstr ""
+
+#: src/Accounts/ApprovalManager.php:56
+msgid "That company is already active."
+msgstr ""
+
+#. translators: 1: date and time, 2: who rejected it, 3: the reason.
+#: src/Accounts/ApprovalManager.php:137
+#, php-format
+msgid "[%1$s] Rejected by %2$s. Reason: %3$s"
+msgstr ""
+
+#: src/Accounts/ApprovalManager.php:140
+msgid "(none given)"
+msgstr ""
+
+#: src/Accounts/ApprovalManager.php:257
+msgid "the system"
+msgstr ""
+
+#: src/Accounts/OrderingGate.php:149
+#: src/Accounts/OrderingGate.php:153
+msgid "Your account is under review. You can browse the catalogue, but ordering is unavailable until it has been approved."
+msgstr ""
+
+#: src/Accounts/OrderingGate.php:154
+msgid "Your account application was not approved. Please get in touch if you think this is a mistake."
+msgstr ""
+
+#: src/Accounts/OrderingGate.php:155
+msgid "Your account is suspended. Please get in touch to restore it."
+msgstr ""
+
+#: src/Accounts/RegistrationForm.php:97
+msgid "your company name"
+msgstr ""
+
+#: src/Accounts/RegistrationForm.php:101
+msgid "your tax or VAT registration number"
+msgstr ""
+
+#. translators: %s: a list of the details that are missing, e.g. "your company name and your tax number".
+#: src/Accounts/RegistrationForm.php:112
+#, php-format
+msgid "Please give %s."
+msgstr ""
+
+#: src/Accounts/RegistrationForm.php:146
+msgid "I am buying for myself"
+msgstr ""
+
+#: src/Accounts/RegistrationForm.php:147
+msgid "I am buying for a company"
+msgstr ""
+
+#: src/Admin/Menu.php:75
+#: src/Admin/Menu.php:76
+#: src/Admin/Menu.php:150
+#: src/Admin/Menu.php:151
+#: src/Admin/Menu.php:174
+msgid "wpfy B2B Wholesale"
+msgstr ""
+
+#: src/Admin/Menu.php:114
+#: src/Settings/SettingsPage.php:97
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Menu.php:169
+#: src/Settings/SettingsPage.php:344
+msgid "You do not have permission to manage wpfy B2B Wholesale."
+msgstr ""
+
+#: src/Admin/Menu.php:175
+msgid "The settings screen could not be loaded."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:87
+msgid "Bulk order"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:94
+msgid "A pad for ordering by part number — typed a row at a time or pasted in from a spreadsheet — priced as that customer would be priced, with over-threshold lines sent to a quote instead of the cart."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:189
+msgid "Looking…"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:190
+#: templates/bulk-order/pad.php:180
+msgid "Add another row"
+msgstr ""
+
+#. translators: %s: the largest number of rows the pad takes.
+#: src/BulkOrder/BulkOrderModule.php:193
+#, php-format
+msgid "This pad takes %s rows at a time."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:197
+#: src/BulkOrder/Frontend/OrderPad.php:547
+#: templates/bulk-order/pad.php:129
+#: templates/bulk-order/summary.php:18
+msgid "To be quoted"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:208
+msgid "The order pad"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:209
+msgid "Where a customer types part numbers straight in. What a line costs, and whether it can be bought at all, is decided by Pricing and Quotes — this is only the way in."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:214
+msgid "Who can use it"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:215
+msgid "Ordering by part number suits people who already have an account. Leaving it open to everyone is fine on a store that sells to the public too."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:222
+msgid "Empty rows to start with"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:223
+msgid "More appear as they are filled in."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:235
+msgid "Most rows in one go"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:236
+msgid "Applies to typed rows and to uploaded files. A limit here is what stops one enormous spreadsheet tying up the site."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:248
+msgid "Largest quantity on one line"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:249
+msgid "Zero for no limit. A typo of an extra zero is common on a pad like this, and it is much cheaper to catch here than in the warehouse."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:261
+msgid "Uploading a file"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:262
+msgid "A purchasing department that already has its order in a spreadsheet should not have to retype it."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:267
+msgid "Let customers upload a CSV"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:268
+msgid "The file is read into the pad for checking, never straight into the cart, so nothing is bought that the customer has not seen priced."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:283
+#: src/Catalog/Document.php:192
+msgid "Anyone"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:284
+#: src/Catalog/Document.php:193
+msgid "Signed-in customers"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:285
+msgid "Signed-in customers who are approved to order"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:342
+msgid "Quick order"
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:414
+msgid "Ordering by part number is available once your account is approved."
+msgstr ""
+
+#: src/BulkOrder/BulkOrderModule.php:415
+msgid "Please sign in to order by part number."
+msgstr ""
+
+#: src/BulkOrder/Csv/OrderImporter.php:80
+msgid "That file could not be opened."
+msgstr ""
+
+#: src/BulkOrder/Csv/OrderImporter.php:92
+msgid "The first row of that file does not name a part-number column. Download the template and start from that."
+msgstr ""
+
+#. translators: %s: the largest number of rows accepted.
+#: src/BulkOrder/Csv/OrderImporter.php:125
+#, php-format
+msgid "Stopped here — this pad takes %s rows at a time. Split the file and send the rest after."
+msgstr ""
+
+#: src/BulkOrder/Csv/OrderImporter.php:159
+msgid "No part number in this row."
+msgstr ""
+
+#. translators: %s: whatever was in the quantity column.
+#: src/BulkOrder/Csv/OrderImporter.php:177
+#, php-format
+msgid "“%s” is not a quantity."
+msgstr ""
+
+#. translators: %s: whatever was in the quantity column.
+#: src/BulkOrder/Csv/OrderImporter.php:189
+#, php-format
+msgid "“%s” is not a whole quantity of one or more."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:188
+msgid "Nothing was filled in."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:282
+msgid "The cart is not available right now."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/Frontend/OrderPad.php:296
+#, php-format
+msgid "%s could not be added to the cart."
+msgstr ""
+
+#. translators: 1: a number of lines, 2: opening link tag, 3: closing link tag.
+#: src/BulkOrder/Frontend/OrderPad.php:322
+#, php-format
+msgid "%1$d line added to your cart. %2$sGo to the cart%3$s"
+msgid_plural "%1$d lines added to your cart. %2$sGo to the cart%3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: a number of lines, 2: opening link tag, 3: closing link tag.
+#: src/BulkOrder/Frontend/OrderPad.php:341
+#, php-format
+msgid "%1$d line needs a quote and is in your quote basket. %2$sReview and send it%3$s"
+msgid_plural "%1$d lines need a quote and are in your quote basket. %2$sReview and send them%3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: a number of lines.
+#: src/BulkOrder/Frontend/OrderPad.php:359
+#, php-format
+msgid "%d line could not be added. It is still on the pad below, with the reason."
+msgid_plural "%d lines could not be added. They are still on the pad below, with the reasons."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:379
+msgid "Uploading a file is not available here."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:401
+msgid "That file had no rows in it."
+msgstr ""
+
+#. translators: %d: a number of rows.
+#: src/BulkOrder/Frontend/OrderPad.php:409
+#, php-format
+msgid "%d row read from your file. Check it over and add it when you are happy."
+msgid_plural "%d rows read from your file. Check them over and add them when you are happy."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:437
+msgid "No file was chosen."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:447
+msgid "That file is too big for this server to accept."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:451
+#: src/Support/PrivateFiles.php:66
+msgid "That file did not arrive. Please try again."
+msgstr ""
+
+#. translators: %s: the largest accepted file size.
+#: src/BulkOrder/Frontend/OrderPad.php:459
+#: src/Support/PrivateFiles.php:74
+#, php-format
+msgid "That file is too big. The limit is %s."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:479
+msgid "Please upload a CSV file."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:517
+#: src/BulkOrder/LineResolver.php:57
+msgid "No part number given."
+msgstr ""
+
+#: src/BulkOrder/Frontend/OrderPad.php:579
+#: src/Quotes/Attachments.php:211
+#: src/Quotes/Attachments.php:228
+#: src/Support/PrivateFiles.php:213
+msgid "That file is not available."
+msgstr ""
+
+#: src/BulkOrder/LineResolver.php:63
+msgid "The quantity has to be a whole number, one or more."
+msgstr ""
+
+#. translators: %s: the largest quantity accepted on one line.
+#: src/BulkOrder/LineResolver.php:74
+#, php-format
+msgid "That is more than we can take on one line. The most is %s — split it across rows, or ask us for a quote."
+msgstr ""
+
+#. translators: %s: the part number the customer typed.
+#: src/BulkOrder/LineResolver.php:87
+#: src/BulkOrder/LineResolver.php:100
+#, php-format
+msgid "Nothing in the catalogue matches “%s”."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/LineResolver.php:113
+#, php-format
+msgid "%s is not available to order at the moment."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/LineResolver.php:124
+#, php-format
+msgid "%s comes in several versions — use the part number of the exact one you want."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/LineResolver.php:143
+#, php-format
+msgid "%s cannot be bought directly. Get in touch and we will price it for you."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/LineResolver.php:198
+#, php-format
+msgid "%s is not sold in that quantity through the website. Please get in touch."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/LineResolver.php:211
+#, php-format
+msgid "%s is quoted rather than sold from the shelf."
+msgstr ""
+
+#. translators: 1: a quantity, 2: a product name.
+#: src/BulkOrder/LineResolver.php:216
+#, php-format
+msgid "At %1$s or more, %2$s is quoted rather than sold from the shelf."
+msgstr ""
+
+#. translators: %s: a product name.
+#: src/BulkOrder/LineResolver.php:298
+#, php-format
+msgid "%s is out of stock."
+msgstr ""
+
+#. translators: 1: a product name, 2: the quantity actually available.
+#: src/BulkOrder/LineResolver.php:315
+#, php-format
+msgid "We only have %2$s of %1$s right now."
+msgstr ""
+
+#: src/Catalog/AccessGate.php:196
+msgid "Sign in to your trade account to download this."
+msgstr ""
+
+#: src/Catalog/AccessGate.php:198
+msgid "This document is available to certain accounts only. Get in touch if you need it."
+msgstr ""
+
+#: src/Catalog/AccessGate.php:200
+msgid "This document is available once your trade account is approved."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:71
+#: src/Catalog/CatalogModule.php:169
+#: src/Catalog/CatalogModule.php:212
+#: src/Catalog/CatalogModule.php:231
+msgid "Documents"
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:111
+msgid "Attach datasheets, spec sheets and certificates and choose who can download them."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:117
+#: src/Support/PrivateFiles.php:98
+msgid "Private uploads are unavailable. Ask your host to block direct web access to the private upload folders."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:124
+msgid "No documents on this product yet."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:138
+msgid "Add documents"
+msgstr ""
+
+#. translators: %s: the largest accepted file size.
+#: src/Catalog/Admin/ProductDocuments.php:143
+#, php-format
+msgid "Up to %s each. New files start locked to signed-in customers; change that below after saving."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:175
+#: src/NetTerms/Gateway.php:125
+msgid "Title"
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:182
+msgid "Who may download it"
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:199
+msgid "No price tiers are defined yet, so the tier option cannot be used. Add tiers under wpfy B2B Wholesale → Settings → Pricing."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:212
+#: src/Pricing/PricingModule.php:169
+msgid "Tiers"
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:226
+msgid "Only used when the gate above is set to price tiers."
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:239
+#: src/Companies/Admin/CompanyMembersScreen.php:219
+#: templates/bulk-order/pad.php:101
+#: templates/company/members.php:119
+#: templates/quotes/basket.php:93
+msgid "Remove"
+msgstr ""
+
+#: src/Catalog/Admin/ProductDocuments.php:241
+msgid "Delete this document and its file when you save."
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:100
+msgid "Catalogue documents"
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:107
+msgid "Datasheets and spec sheets on a product, each given only to the people entitled to it — anyone, signed-in customers, approved accounts, or named price tiers."
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:161
+msgid "Documents on a product"
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:162
+msgid "Who may download each document is set on the document itself, on the product’s Documents tab. What is here is how the panel behaves."
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:167
+msgid "Panel heading"
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:168
+msgid "Shown above the list on a product page."
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:174
+msgid "Show documents a visitor cannot download"
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:175
+msgid "Recommended. A locked row with \"sign in to download\" tells a prospect the document exists and how to get it; hiding it tells them there is nothing to have."
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:181
+msgid "Open documents in the browser"
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:182
+msgid "Rather than downloading them. Convenient for PDFs; turn it off if you would rather people kept a copy."
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:188
+msgid "Largest document"
+msgstr ""
+
+#: src/Catalog/CatalogModule.php:189
+msgid "Megabytes. Your server’s own upload limit still applies and may be lower."
+msgstr ""
+
+#: src/Catalog/Document.php:194
+msgid "Approved trade accounts"
+msgstr ""
+
+#: src/Catalog/Document.php:195
+msgid "Only these price tiers"
+msgstr ""
+
+#: src/Catalog/Downloads.php:145
+msgid "That document is not available."
+msgstr ""
+
+#: src/Catalog/Downloads.php:146
+msgid "Not available"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:82
+#: src/Companies/Admin/CompanyAdmin.php:83
+#: src/Companies/Admin/CompanyAdmin.php:168
+#: src/Companies/CompaniesModule.php:101
+msgid "Companies"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:120
+msgid "Remove this shipping address?"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:121
+msgid "Remove this person from the company? Their orders are kept."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:133
+msgid "You do not have permission to view companies."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:174
+#: src/Companies/Admin/CompanyEditScreen.php:58
+msgid "Add company"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:185
+msgid "Search companies"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:203
+msgid "You do not have permission to delete companies."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:217
+msgid "Delete company"
+msgstr ""
+
+#. translators: 1: company name, 2: number of people attached.
+#: src/Companies/Admin/CompanyAdmin.php:224
+#, php-format
+msgid "Deleting %1$s also removes %2$d person from it. Orders already placed are kept."
+msgid_plural "Deleting %1$s also removes %2$d people from it. Orders already placed are kept."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Companies/Admin/CompanyAdmin.php:243
+msgid "Delete permanently"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:248
+#: src/Pricing/Admin/PriceRuleAdmin.php:210
+#: src/Pricing/Admin/PriceRuleEditScreen.php:74
+msgid "Cancel"
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:261
+#: src/Companies/Admin/CompanyAdmin.php:319
+#: src/Companies/Admin/CompanyAdmin.php:346
+msgid "You do not have permission to manage companies."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:305
+msgid "Company saved."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:332
+msgid "Company deleted."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:367
+msgid "No account matches that email address or username."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:373
+msgid "That person was added to the company."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:388
+msgid "Invitation sent."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:399
+msgid "A fresh invitation has been sent. The previous link no longer works."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:408
+#: src/Companies/Admin/CompanyAdmin.php:429
+#: src/Companies/CompanyManager.php:289
+#: src/Companies/CompanyManager.php:337
+msgid "That membership no longer exists."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:420
+msgid "Membership updated."
+msgstr ""
+
+#: src/Companies/Admin/CompanyAdmin.php:435
+msgid "That person was removed from the company."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:43
+msgid "You do not have permission to edit companies."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:58
+#: src/Companies/Admin/CompanyMembersScreen.php:66
+msgid "Edit company"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:65
+msgid "Manage people"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:83
+msgid "Create company"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:83
+msgid "Save company"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:95
+msgid "Details"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:101
+#: templates/account/registration-fields.php:54
+#: templates/reps/switcher.php:128
+msgid "Company name"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:105
+#: src/Companies/Admin/CompanyListTable.php:67
+#: src/Companies/Admin/CompanyMembersScreen.php:95
+#: src/Companies/Admin/CompanyMembersScreen.php:186
+#: src/NetTerms/Admin/AccountsAdmin.php:187
+#: src/Quotes/Admin/QuoteListTable.php:64
+#: templates/company/members.php:32
+#: templates/company/members.php:97
+#: templates/quotes/my-quotes.php:38
+msgid "Status"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:120
+msgid "Only an active company can place orders. Suspending one leaves every record intact."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:163
+msgid "Default price tier"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:166
+msgid "No tier"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:187
+#: src/NetTerms/Admin/OrderScreen.php:64
+msgid "Credit account"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:191
+msgid "Leave the limit at zero for a company that pays up front. A company with a limit and an active status can choose “Pay on account” at checkout."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:198
+#: src/NetTerms/Admin/AccountsAdmin.php:271
+msgid "Credit limit"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:204
+msgid "Credit used"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:206
+msgid "Maintained automatically once net terms are in use. Editable here so an opening balance can be set — but a payment is better recorded under Credit accounts, which keeps a ledger entry for it."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:211
+#: src/NetTerms/NetTermsModule.php:222
+msgid "Days to pay"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:213
+msgid "Zero uses the store default. Sets the due date on this company’s invoices."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:218
+msgid "Purchase order"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:220
+msgid "This company must give a PO reference on every order"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:221
+msgid "Some buyers’ finance departments will not pay an invoice without one. Leave it off for customers who have no PO system."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:234
+#: templates/company/details.php:70
+msgid "Billing address"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:262
+msgid "Shipping addresses"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:266
+msgid "A company can deliver to several sites. Give each one a label its buyers will recognise."
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:280
+msgid "Add a shipping address"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:300
+#: templates/company/details.php:79
+msgid "Shipping address"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:319
+msgid "Remove this address"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:332
+msgid "Label"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:333
+msgid "First name"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:334
+msgid "Last name"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:335
+#: src/Companies/Admin/CompanyListTable.php:66
+#: src/NetTerms/Admin/AccountsAdmin.php:182
+#: src/NetTerms/Admin/OrderScreen.php:94
+#: src/Pricing/Admin/PriceRuleEditScreen.php:180
+#: src/Quotes/Admin/QuoteEditScreen.php:109
+#: templates/emails/registration-admin-notice.php:34
+#: templates/emails/registration-received.php:54
+msgid "Company"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:336
+msgid "Address line 1"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:337
+msgid "Address line 2"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:338
+msgid "Town or city"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:339
+msgid "County or state"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:340
+msgid "Postcode"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:341
+msgid "Country code"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:342
+msgid "Phone"
+msgstr ""
+
+#: src/Companies/Admin/CompanyEditScreen.php:343
+msgid "Email"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:68
+#: src/Companies/Admin/CompanyListTable.php:190
+#: templates/company/members.php:23
+msgid "People"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:69
+msgid "Tax ID"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:70
+msgid "Credit"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:71
+msgid "Last updated"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:104
+#: src/Pricing/Admin/PriceRuleListTable.php:95
+#: src/Quotes/Admin/QuoteListTable.php:83
+msgid "All"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:189
+#: src/Pricing/Admin/PriceRuleListTable.php:187
+msgid "Edit"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:197
+#: src/Pricing/Admin/PriceRuleListTable.php:195
+msgid "Delete"
+msgstr ""
+
+#. translators: %d: number of people attached to the company.
+#: src/Companies/Admin/CompanyListTable.php:234
+#, php-format
+msgid "%d person"
+msgid_plural "%d people"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Companies/Admin/CompanyListTable.php:245
+msgid "No account"
+msgstr ""
+
+#. translators: 1: credit remaining, 2: credit limit.
+#: src/Companies/Admin/CompanyListTable.php:251
+#, php-format
+msgid "%1$s of %2$s left"
+msgstr ""
+
+#: src/Companies/Admin/CompanyListTable.php:273
+msgid "No companies yet."
+msgstr ""
+
+#. translators: %s: company name.
+#: src/Companies/Admin/CompanyMembersScreen.php:57
+#, php-format
+msgid "People at %s"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:92
+msgid "Person"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:93
+#: src/Companies/Admin/CompanyMembersScreen.php:164
+#: src/Companies/Admin/CompanyMembersScreen.php:336
+#: templates/company/invite-form.php:37
+#: templates/company/members.php:30
+#: templates/company/members.php:64
+msgid "Role"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:94
+#: src/Companies/Admin/CompanyMembersScreen.php:181
+#: src/Companies/Admin/CompanyMembersScreen.php:365
+#: templates/company/invite-form.php:48
+#: templates/company/members.php:31
+#: templates/company/members.php:79
+msgid "Spending limit"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:96
+msgid "Since"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:99
+#: templates/company/members.php:34
+#: templates/quotes/basket.php:61
+msgid "Actions"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:108
+msgid "Nobody is attached to this company yet."
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:142
+#: templates/company/members.php:89
+msgid "None"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:183
+#: src/Companies/Admin/CompanyMembersScreen.php:366
+#: templates/company/invite-form.php:53
+#: templates/company/members.php:86
+msgid "No cap"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:212
+#: templates/company/members.php:110
+msgid "Save"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:216
+msgid "Resend invitation"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:261
+msgid "Add an existing account"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:275
+msgid "Email address or username"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:276
+msgid "The account has to exist already. To bring in someone new, send an invitation instead."
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:283
+msgid "Add to company"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:295
+msgid "Invite someone by email"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:299
+msgid "They receive a link that attaches their account to this company. The link only works for the address it was sent to."
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:314
+#: templates/company/invite-form.php:32
+msgid "Email address"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:321
+#: templates/company/invite-form.php:59
+msgid "Send invitation"
+msgstr ""
+
+#: src/Companies/Admin/CompanyMembersScreen.php:367
+msgid "Leave empty for no personal cap. The company’s own credit limit still applies either way."
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:108
+msgid "Company records, the people attached to them, and what each of those people is allowed to do. Every other OFB module builds on this one."
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:179
+msgid "What each company role may do"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:180
+msgid "Every permission check reads this grid at runtime, so a change here takes effect immediately and everywhere. The roles themselves are fixed in code; only what they are allowed to do is set here."
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:185
+msgid "Role permissions"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:197
+msgid "Account area"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:198
+msgid "A customer who does not belong to a company never sees any of this, whatever these settings say."
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:203
+msgid "Show a “My Company” page in the customer account area"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:204
+msgid "Lists the company’s people and their roles. Owners can manage members from it."
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:210
+msgid "Let company owners invite their own colleagues"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:211
+msgid "Turn this off if you would rather add every company user yourself from the admin."
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:234
+msgid "Permission"
+msgstr ""
+
+#. translators: 1: permission label, 2: role label.
+#: src/Companies/CompaniesModule.php:266
+#, php-format
+msgid "%1$s for %2$s"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:276
+msgid "Always allowed"
+msgstr ""
+
+#: src/Companies/CompaniesModule.php:295
+msgid "Greyed-out boxes cannot be changed: an owner who could not manage their own company would have no way back in."
+msgstr ""
+
+#: src/Companies/Company.php:260
+#: src/Companies/CompanyUser.php:230
+#: src/Pricing/Admin/PriceRuleListTable.php:63
+#: templates/company/members.php:99
+msgid "Active"
+msgstr ""
+
+#: src/Companies/Company.php:261
+msgid "Pending approval"
+msgstr ""
+
+#: src/Companies/Company.php:262
+msgid "Suspended"
+msgstr ""
+
+#: src/Companies/Company.php:263
+msgid "Rejected"
+msgstr ""
+
+#: src/Companies/CompanyManager.php:73
+#: src/Companies/CompanyManager.php:126
+msgid "The company could not be saved."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:192
+msgid "The company could not be deleted."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:231
+msgid "That user account could not be found."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:235
+msgid "That user already belongs to this company."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:255
+msgid "That user could not be added to the company."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:311
+msgid "That membership could not be saved."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:358
+msgid "That member could not be removed."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:403
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:409
+msgid "That person already belongs to this company."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:413
+msgid "That address has already been invited. Resend the existing invitation instead."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:438
+msgid "The invitation could not be created."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:482
+msgid "That invitation is no longer outstanding."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:496
+msgid "The invitation could not be reissued."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:517
+msgid "You need to be signed in to accept an invitation."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:523
+msgid "That invitation link is not valid. It may have already been used."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:527
+msgid "That invitation has expired. Ask the company owner to send a new one."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:539
+msgid "Please confirm that you want to join this company."
+msgstr ""
+
+#. translators: %s: the email address the invitation was sent to.
+#: src/Companies/CompanyManager.php:548
+#, php-format
+msgid "This invitation was sent to %s. Sign in with that account to accept it."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:555
+msgid "You already belong to this company."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:563
+msgid "The invitation could not be accepted."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:685
+msgid "This is the company’s only owner. Give someone else the Owner role first."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:699
+msgid "A company needs a name."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:703
+msgid "That is not a status a company can have."
+msgstr ""
+
+#: src/Companies/CompanyManager.php:707
+msgid "Credit figures cannot be negative."
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:53
+msgid "Place orders"
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:54
+msgid "Request quotes"
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:55
+msgid "Approve orders"
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:56
+msgid "View company orders"
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:57
+msgid "View invoices"
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:58
+msgid "Manage company users"
+msgstr ""
+
+#: src/Companies/CompanyPermissions.php:59
+msgid "Edit company details"
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:58
+msgid "Owner"
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:59
+msgid "Full control of the company record and its people. Never capped by a spending limit."
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:62
+msgid "Buyer"
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:63
+msgid "Places orders and requests quotes, within their spending limit if one is set."
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:66
+msgid "Approver"
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:67
+msgid "Signs off a buyer’s order or quote before it is placed."
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:70
+msgid "Viewer"
+msgstr ""
+
+#: src/Companies/CompanyRoles.php:71
+msgid "Read-only. For finance or accounts staff who need visibility without purchasing rights."
+msgstr ""
+
+#: src/Companies/CompanyUser.php:231
+msgid "Invited"
+msgstr ""
+
+#: src/Companies/CompanyUser.php:232
+#: templates/company/members.php:100
+msgid "Deactivated"
+msgstr ""
+
+#: src/Companies/Frontend/CompanyOrders.php:138
+#: src/Companies/Frontend/CompanyOrders.php:144
+#: src/Reps/Attribution.php:247
+#: src/Reps/Attribution.php:270
+#: src/Reps/Attribution.php:275
+msgid "Placed by"
+msgstr ""
+
+#: src/Companies/Frontend/CompanyOrders.php:189
+msgid "You"
+msgstr ""
+
+#: src/Companies/Frontend/CompanyOrders.php:194
+#: src/Quotes/Admin/QuoteListTable.php:189
+#: src/Quotes/Quote.php:336
+msgid "Guest"
+msgstr ""
+
+#: src/Companies/Frontend/InviteHandler.php:70
+msgid "That invitation link is not valid. It may have already been used, or a newer one may have been sent."
+msgstr ""
+
+#: src/Companies/Frontend/InviteHandler.php:78
+msgid "The company behind that invitation no longer exists."
+msgstr ""
+
+#. translators: 1: company name, 2: opening link tag, 3: closing link tag.
+#: src/Companies/Frontend/InviteHandler.php:95
+#, php-format
+msgid "You have been invited to join %1$s. %2$sAccept invitation%3$s."
+msgstr ""
+
+#. translators: %s: company name.
+#: src/Companies/Frontend/InviteHandler.php:116
+#, php-format
+msgid "You are now part of %s."
+msgstr ""
+
+#. translators: 1: company name, 2: the invited email address.
+#: src/Companies/Frontend/InviteHandler.php:137
+#, php-format
+msgid "You have been invited to join %1$s. Sign in as %2$s to accept, or create an account with that address."
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:116
+#: src/Companies/Frontend/MyCompanyPage.php:123
+msgid "My Company"
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:211
+msgid "You do not have permission to manage this company’s people."
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:219
+#: src/Reps/RepSession.php:122
+msgid "That company could not be found."
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:234
+msgid "Invitations are turned off for this store. Ask the shop to add your colleague for you."
+msgstr ""
+
+#. translators: %s: email address the invitation was sent to.
+#: src/Companies/Frontend/MyCompanyPage.php:248
+#, php-format
+msgid "Invitation sent to %s."
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:264
+msgid "That person is not part of your company."
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:273
+msgid "That person was removed from your company."
+msgstr ""
+
+#: src/Companies/Frontend/MyCompanyPage.php:288
+msgid "Saved."
+msgstr ""
+
+#. translators: 1: company name, 2: site name.
+#: src/Companies/InviteMailer.php:91
+#, php-format
+msgid "You have been invited to join %1$s on %2$s"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: running PHP version.
+#: src/Install/Activator.php:132
+#, php-format
+msgid "wpfy B2B Wholesale requires PHP %1$s or later. This server is running PHP %2$s."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: running WordPress version.
+#: src/Install/Activator.php:139
+#, php-format
+msgid "wpfy B2B Wholesale requires WordPress %1$s or later. This site is running WordPress %2$s."
+msgstr ""
+
+#: src/Install/Activator.php:153
+msgid "wpfy B2B Wholesale cannot be activated"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:93
+#: src/NetTerms/Admin/AccountsAdmin.php:94
+#: src/NetTerms/Admin/AccountsAdmin.php:163
+#: src/NetTerms/Admin/AccountsAdmin.php:242
+msgid "Credit accounts"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:138
+msgid "You do not have permission to manage credit accounts."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:173
+msgid "No company has a credit limit yet. Set one on a company to let it order on account."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:183
+msgid "Limit"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:184
+msgid "Owed"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:185
+#: src/NetTerms/Admin/AccountsAdmin.php:273
+msgid "Available"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:186
+#: src/NetTerms/NetTermsModule.php:216
+#: src/Quotes/Admin/QuoteEditScreen.php:249
+msgid "Terms"
+msgstr ""
+
+#. translators: %s: an amount of money.
+#: src/NetTerms/Admin/AccountsAdmin.php:208
+#, php-format
+msgid "Ledger disagrees by %s"
+msgstr ""
+
+#. translators: %d: a number of days.
+#: src/NetTerms/Admin/AccountsAdmin.php:220
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:223
+msgid "On receipt"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:251
+msgid "All credit accounts"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:272
+msgid "Currently owed"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:281
+msgid "Ledger check"
+msgstr ""
+
+#. translators: %s: an amount of money.
+#: src/NetTerms/Admin/AccountsAdmin.php:285
+#, php-format
+msgid "The balance is %s away from the sum of the entries below. Something changed it without going through this screen."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:302
+#: src/NetTerms/Admin/OrderScreen.php:150
+msgid "Record a payment"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:305
+msgid "Nothing is outstanding on this account."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:321
+msgid "Amount received"
+msgstr ""
+
+#. translators: %s: an amount of money.
+#: src/NetTerms/Admin/AccountsAdmin.php:326
+#, php-format
+msgid "At most %s, which is what is outstanding."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:334
+msgid "Against which invoice"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:336
+msgid "Leave as a payment on account when it does not settle one invoice in particular."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:341
+msgid "How it arrived"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:356
+msgid "Their reference"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:357
+msgid "A cheque number or transfer reference, so this can be matched to the bank statement later."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:367
+msgid "Record this payment"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:379
+msgid "Payment on account"
+msgstr ""
+
+#. translators: 1: an invoice number or order number, 2: the amount still owed.
+#: src/NetTerms/Admin/AccountsAdmin.php:390
+#, php-format
+msgid "%1$s — %2$s outstanding"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:408
+msgid "Account history"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:418
+msgid "Nothing has moved on this account yet."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:426
+msgid "When"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:427
+msgid "What"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:428
+#: src/NetTerms/InvoiceRenderer.php:268
+#: src/Quotes/Admin/QuoteEditScreen.php:122
+msgid "Order"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:429
+#: templates/emails/quote-admin-notice.php:28
+msgid "Reference"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:430
+#: src/NetTerms/InvoiceRenderer.php:423
+msgid "Amount"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:431
+msgid "By"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:472
+msgid "System"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:501
+msgid "Undo this payment? The amount goes back onto what the company owes."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:502
+msgid "Undo"
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:514
+msgid "You do not have permission to record payments."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:543
+msgid "You do not have permission to change credit accounts."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:552
+msgid "That entry cannot be undone."
+msgstr ""
+
+#. translators: %d: a ledger entry id.
+#: src/NetTerms/Admin/AccountsAdmin.php:563
+#, php-format
+msgid "Undid recorded payment #%d."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:591
+msgid "Payment recorded."
+msgstr ""
+
+#: src/NetTerms/Admin/AccountsAdmin.php:592
+msgid "That payment was undone and the amount is owed again."
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:97
+msgid "None recorded"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:101
+msgid "Charged to credit"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:102
+msgid "Nothing"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:107
+msgid "Still owed"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:110
+msgid "Paid in full"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:117
+#: src/NetTerms/NetTermsModule.php:441
+msgid "Invoice"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:123
+msgid "Download PDF"
+msgstr ""
+
+#. translators: %s: an order status label.
+#: src/NetTerms/Admin/OrderScreen.php:128
+#, php-format
+msgid "Issued when the order becomes %s."
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:135
+#: src/NetTerms/InvoiceRenderer.php:267
+msgid "Due"
+msgstr ""
+
+#: src/NetTerms/Admin/OrderScreen.php:141
+msgid "Their PO"
+msgstr ""
+
+#: src/NetTerms/Blocks/NetTermsBlockSupport.php:115
+#: src/NetTerms/Gateway.php:128
+msgid "Pay on account"
+msgstr ""
+
+#: src/NetTerms/Blocks/NetTermsBlockSupport.php:124
+#: src/NetTerms/PurchaseOrders.php:89
+#: src/NetTerms/PurchaseOrders.php:250
+msgid "Your purchase order reference"
+msgstr ""
+
+#: src/NetTerms/Blocks/NetTermsBlockSupport.php:125
+#: src/NetTerms/PurchaseOrders.php:97
+msgid "Optional. If you give one, it goes on the invoice."
+msgstr ""
+
+#: src/NetTerms/Blocks/NetTermsBlockSupport.php:126
+#: src/NetTerms/PurchaseOrders.php:96
+msgid "Your account is set up to need one. It goes on the invoice."
+msgstr ""
+
+#: src/NetTerms/Blocks/NetTermsBlockSupport.php:127
+msgid "Please enter your purchase order reference."
+msgstr ""
+
+#. translators: 1: credit still available, 2: the credit limit.
+#: src/NetTerms/Blocks/NetTermsBlockSupport.php:130
+#: src/NetTerms/Gateway.php:179
+#, php-format
+msgid "You have %1$s available of a %2$s limit."
+msgstr ""
+
+#: src/NetTerms/CreditAccount.php:125
+msgid "There is nothing to charge on this order."
+msgstr ""
+
+#: src/NetTerms/CreditAccount.php:260
+msgid "Enter an amount greater than zero."
+msgstr ""
+
+#. translators: %s: the amount currently outstanding.
+#: src/NetTerms/CreditAccount.php:272
+#, php-format
+msgid "That is more than is outstanding on this account. There is %s owing."
+msgstr ""
+
+#: src/NetTerms/CreditAccount.php:292
+msgid "That payment could not be recorded. Nothing was changed."
+msgstr ""
+
+#: src/NetTerms/CreditAccount.php:335
+msgid "Enter an amount to adjust by."
+msgstr ""
+
+#: src/NetTerms/CreditAccount.php:339
+msgid "That adjustment could not be made."
+msgstr ""
+
+#. translators: 1: the order total, 2: credit still available, 3: the credit limit.
+#: src/NetTerms/CreditAccount.php:416
+#, php-format
+msgid "This order comes to %1$s, and there is %2$s left on your account against a limit of %3$s. Pay down the balance or use another payment method, and get in touch if you would like the limit reviewed."
+msgstr ""
+
+#. translators: %s: an amount of money.
+#: src/NetTerms/CreditAccount.php:479
+#, php-format
+msgid "Payment of %s recorded against the account."
+msgstr ""
+
+#: src/NetTerms/CreditEntry.php:181
+msgid "Order placed"
+msgstr ""
+
+#: src/NetTerms/CreditEntry.php:182
+msgid "Payment received"
+msgstr ""
+
+#: src/NetTerms/CreditEntry.php:183
+msgid "Order cancelled"
+msgstr ""
+
+#: src/NetTerms/CreditEntry.php:184
+msgid "Adjustment"
+msgstr ""
+
+#: src/NetTerms/Gateway.php:60
+msgid "Pay on account (net terms)"
+msgstr ""
+
+#: src/NetTerms/Gateway.php:61
+msgid "Lets approved companies place orders against an agreed credit limit and pay on invoice. Limits are set on each company under wpfy B2B Wholesale → Companies."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:119
+msgid "Enable"
+msgstr ""
+
+#: src/NetTerms/Gateway.php:121
+msgid "Let approved companies pay on account"
+msgstr ""
+
+#: src/NetTerms/Gateway.php:127
+msgid "What the customer sees at checkout."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:132
+#: src/NetTerms/InvoiceRenderer.php:420
+msgid "Description"
+msgstr ""
+
+#: src/NetTerms/Gateway.php:134
+msgid "Shown under the title. The customer’s own balance is added to this automatically."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:135
+msgid "Charge this order to your account and pay against the invoice."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:138
+msgid "Instructions"
+msgstr ""
+
+#: src/NetTerms/Gateway.php:140
+msgid "Added to the order confirmation page and email."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:141
+msgid "Your invoice will follow. Please quote the invoice number when you pay."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:229
+msgid "Paying on account is not available on this order."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:257
+msgid "That order could not be found."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:263
+msgid "Paying on account is only available to company accounts."
+msgstr ""
+
+#. translators: 1: an amount of money, 2: a company name.
+#: src/NetTerms/Gateway.php:293
+#, php-format
+msgid "%1$s charged to %2$s’s credit account."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:304
+msgid "Placed on account."
+msgstr ""
+
+#: src/NetTerms/Gateway.php:331
+msgid "This account cannot pay on terms at the moment. Please choose another payment method or get in touch."
+msgstr ""
+
+#. translators: %s: an invoice number.
+#: src/NetTerms/Invoice.php:88
+#, php-format
+msgid "Invoice %s issued."
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:142
+#: src/NetTerms/InvoiceRenderer.php:168
+msgid "That invoice is not available."
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:157
+msgid "You do not have permission to view invoices."
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:184
+msgid "This order has not been invoiced yet."
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:249
+msgid "INVOICE"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:265
+msgid "Invoice number"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:266
+msgid "Issued"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:272
+msgid "Your reference"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:285
+msgid "OVERDUE"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:306
+msgid "Billed to"
+msgstr ""
+
+#. translators: %s: a tax registration number.
+#: src/NetTerms/InvoiceRenderer.php:346
+#, php-format
+msgid "Tax ID: %s"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:421
+#: src/Quotes/Admin/QuoteEditScreen.php:166
+msgid "Qty"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:422
+msgid "Each"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:448
+msgid "Subtotal"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:455
+msgid "Tax"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:458
+#: src/Quotes/Admin/QuoteEditScreen.php:229
+#: src/Quotes/Admin/QuoteListTable.php:63
+#: templates/bulk-order/pad.php:99
+#: templates/emails/quote-sent.php:49
+#: templates/quotes/my-quotes.php:37
+#: templates/quotes/quote.php:67
+#: templates/quotes/quote.php:91
+msgid "Total"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:472
+msgid "Still to pay"
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:477
+msgid "PAID IN FULL"
+msgstr ""
+
+#. translators: 1: a number of days, 2: a date.
+#: src/NetTerms/InvoiceRenderer.php:498
+#, php-format
+msgid "Payment terms: %1$d days. Due %2$s."
+msgstr ""
+
+#: src/NetTerms/InvoiceRenderer.php:502
+msgid "Payment due on receipt."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:109
+msgid "Net terms"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:116
+msgid "Lets approved companies order against a credit limit and pay on invoice, with a ledger of every movement and a screen for recording payments."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:217
+msgid "Defaults for companies that have not been given their own. A company’s own terms always win."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:223
+msgid "Net 30 is the usual arrangement. Zero means payment is due on receipt."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:235
+msgid "An order placed on account becomes"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:236
+msgid "Not “paid”, whichever is chosen — nothing has been paid yet, and recording it as paid would make every revenue report in the shop wrong."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:244
+msgid "Invoicing"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:245
+msgid "Invoice numbers have to be sequential and gapless in most places a business sells, so the counter here is separate from order numbers and only ever moves forward."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:250
+msgid "Issue the invoice when an order becomes"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:251
+msgid "Most shops invoice on despatch. Some invoice as soon as the order is taken."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:258
+msgid "Invoice number format"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:259
+msgid "Use {number} for the sequence, and {year} or {month} if you want them in it."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:265
+msgid "Pad the sequence to"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:266
+msgid "Digits. Five gives INV-00001."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:278
+msgid "Start the sequence at"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:279
+msgid "Only read before the first invoice is issued. Set it to carry on from an old system’s numbering."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:290
+msgid "Payment instructions"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:291
+msgid "Printed at the foot of every invoice. Bank details go here."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:367
+msgid "Order cancelled."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:381
+msgid "Order refunded."
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:587
+msgid "Bank transfer"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:588
+msgid "Cheque"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:589
+msgid "Card"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:590
+msgid "Cash"
+msgstr ""
+
+#: src/NetTerms/NetTermsModule.php:591
+msgid "Direct debit"
+msgstr ""
+
+#: src/NetTerms/PurchaseOrders.php:90
+msgid "required"
+msgstr ""
+
+#: src/NetTerms/PurchaseOrders.php:131
+msgid "Your account needs a purchase order reference on every order. Please add yours to pay on account."
+msgstr ""
+
+#: src/NetTerms/PurchaseOrders.php:195
+msgid "Purchase order reference"
+msgstr ""
+
+#: src/NetTerms/PurchaseOrders.php:221
+msgid "Your reference:"
+msgstr ""
+
+#. translators: %s: minimum supported WooCommerce version.
+#: src/Plugin.php:418
+#, php-format
+msgid "wpfy B2B Wholesale is inactive because WooCommerce %s or later was not found. Your data is untouched; the plugin resumes as soon as WooCommerce is active."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:74
+#: src/Pricing/Admin/PriceRuleAdmin.php:75
+#: src/Pricing/Admin/PriceRuleAdmin.php:143
+#: src/Pricing/PricingModule.php:92
+msgid "Pricing"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:108
+#: src/Pricing/Admin/PriceRuleAdmin.php:223
+#: src/Pricing/Admin/PriceRuleAdmin.php:287
+#: src/Pricing/Admin/PriceRuleAdmin.php:314
+#: src/Pricing/Admin/PriceRuleAdmin.php:384
+msgid "You do not have permission to manage pricing."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:148
+msgid "Add rule"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:150
+msgid "Import from CSV"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:157
+msgid "Most specific wins: a rule for one customer beats one for their company, which beats one for their price tier. Volume breaks apply on top of whichever of those won."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:165
+msgid "Search rules"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:183
+#: src/Pricing/Admin/PriceRuleAdmin.php:232
+#: src/Pricing/Admin/PriceRuleEditScreen.php:45
+msgid "That rule no longer exists."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:187
+msgid "Delete price rule"
+msgstr ""
+
+#. translators: %s: a description of who the rule prices for.
+#: src/Pricing/Admin/PriceRuleAdmin.php:194
+#, php-format
+msgid "This rule prices for: %s. Removing it means those customers go back to whatever the next rule, or the catalogue price, says."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:205
+msgid "Delete rule"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:268
+#: src/Pricing/Csv/RuleImporter.php:242
+msgid "The rule could not be saved."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:273
+msgid "Price rule saved. Cached prices have been cleared."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:297
+msgid "Price rule deleted."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:299
+msgid "That rule could not be deleted."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:325
+msgid "Choose a CSV file to import."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:342
+msgid "That does not look like a CSV file."
+msgstr ""
+
+#. translators: 1: rows that would import, 2: rows in the file.
+#: src/Pricing/Admin/PriceRuleAdmin.php:359
+#, php-format
+msgid "Checked only — nothing was saved. %1$d of %2$d rows would import."
+msgstr ""
+
+#. translators: 1: rows imported, 2: rows in the file.
+#: src/Pricing/Admin/PriceRuleAdmin.php:365
+#, php-format
+msgid "Imported %1$d of %2$d rows."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:408
+#: src/Pricing/Csv/RuleImporter.php:197
+msgid "A percentage has to be between 0 and 100."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:412
+#: src/Pricing/Csv/RuleImporter.php:203
+msgid "A price cannot be negative."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:418
+msgid "Choose who this rule prices for."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:422
+msgid "That price tier does not exist. Add it under Settings first."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:426
+msgid "A volume break needs a quantity of 2 or more, otherwise it applies to every order and is just a discount."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleAdmin.php:430
+#: src/Pricing/Csv/RuleImporter.php:225
+msgid "The end date is before the start date."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:54
+msgid "Add price rule"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:54
+msgid "Edit price rule"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:69
+msgid "Create rule"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:69
+msgid "Save rule"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:89
+msgid "What it prices"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:93
+#: src/Pricing/Admin/PriceRuleListTable.php:59
+msgid "Applies to"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:97
+#: src/Pricing/Admin/PriceRuleListTable.php:169
+msgid "Every product"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:98
+msgid "One product"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:99
+msgid "One product category"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:113
+msgid "Product ID"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:115
+msgid "The numeric ID of the product. The CSV importer accepts SKUs instead, which is usually easier."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:118
+msgid "Category"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:126
+msgid "Choose a category"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:135
+msgid "A rule on a parent category prices everything beneath it too."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:148
+msgid "Who it prices for"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:152
+msgid "Scope"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:168
+msgid "Most specific wins. A customer rule beats a company rule, which beats a tier rule. A volume break applies on top of whichever of those won."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:175
+msgid "Customer ID"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:177
+msgid "The WordPress user ID. The CSV importer accepts email addresses instead."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:182
+msgid "Choose a company"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:199
+msgid "Price tier"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:206
+msgid "No price tiers are defined yet. Add some under wpfy B2B Wholesale → Settings → Pricing."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:233
+msgid "The price"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:237
+msgid "Kind"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:253
+msgid "A fixed price replaces whatever else applied. A percentage comes off it — which is how a volume break stacks on a negotiated company price rather than throwing it away."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:260
+msgid "Value"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:266
+msgid "From quantity"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:268
+msgid "The rule starts applying at this quantity. Leave at 1 for a rule that always applies."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:273
+#: src/Pricing/Admin/PriceRuleListTable.php:64
+msgid "Priority"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:275
+msgid "Only used to break a tie between two rules that are equally specific. Lower wins."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:280
+msgid "Currency"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:283
+msgid "Leave empty to apply in any currency."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:296
+msgid "When it is live"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:300
+msgid "Leave both empty for a rule with no end date. Dates are read in your site’s timezone."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:306
+msgid "Starts"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleEditScreen.php:307
+msgid "Ends"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:34
+msgid "Import price rules"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:40
+msgid "Upload a file"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:55
+msgid "CSV file"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:60
+msgid "Check first"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:61
+msgid "Check the file without saving anything"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:62
+msgid "Leave this ticked the first time. Untick it once the report comes back clean."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:67
+msgid "Upload"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:95
+msgid "Last upload"
+msgstr ""
+
+#. translators: 1: rows accepted, 2: rows in the file, 3: rows rejected.
+#: src/Pricing/Admin/PriceRuleImportScreen.php:102
+#, php-format
+msgid "%1$d of %2$d rows accepted, %3$d rejected."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:113
+msgid "Nothing was saved — this was a check only."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:124
+msgid "Line"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:125
+msgid "Why it was rejected"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:147
+msgid "What the file should look like"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:158
+msgid "Download the template"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:164
+msgid "Columns can be in any order, and any you leave out take their default. Identifiers accept the human form: a SKU rather than a product ID, a company name rather than its ID, an email address rather than a user ID."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:168
+msgid "A product SKU, or its numeric ID. Leave empty for a category rule or a rule on everything."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:169
+msgid "A product category slug, name or ID. Leave empty unless this is a category rule."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:170
+msgid "everyone, customer, company, role, or volume. Defaults to everyone."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:171
+msgid "Who it prices for: an email address, a company name, or a price tier slug. Leave empty for everyone and volume."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:172
+msgid "The quantity the rule starts at. Defaults to 1. A volume rule needs 2 or more."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:173
+msgid "The amount, or the percentage when price_type is percentage."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:174
+msgid "fixed or percentage. Defaults to fixed."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:175
+msgid "A three-letter code, or empty for any currency."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:176
+msgid "Tie-break between equally specific rules. Lower wins. Defaults to 10."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:177
+#: src/Pricing/Admin/PriceRuleImportScreen.php:178
+msgid "YYYY-MM-DD, or empty."
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:182
+msgid "Column"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:183
+msgid "What goes in it"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleImportScreen.php:196
+msgid "Example"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:60
+msgid "For"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:61
+msgid "From qty"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:62
+msgid "Price"
+msgstr ""
+
+#. translators: %d: a product id that no longer resolves.
+#: src/Pricing/Admin/PriceRuleListTable.php:175
+#, php-format
+msgid "Missing product #%d"
+msgstr ""
+
+#. translators: %s: a product category name.
+#: src/Pricing/Admin/PriceRuleListTable.php:179
+#, php-format
+msgid "Category: %s"
+msgstr ""
+
+#. translators: %d: a term id that no longer resolves.
+#: src/Pricing/Admin/PriceRuleListTable.php:180
+#, php-format
+msgid "Missing category #%d"
+msgstr ""
+
+#. translators: %s: a discount percentage.
+#: src/Pricing/Admin/PriceRuleListTable.php:227
+#, php-format
+msgid "%s%% off"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:235
+msgid "Always"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:241
+msgid "now"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:242
+msgid "no end"
+msgstr ""
+
+#: src/Pricing/Admin/PriceRuleListTable.php:260
+msgid "No price rules yet. Every customer pays the catalogue price."
+msgstr ""
+
+#: src/Pricing/Csv/RuleImporter.php:94
+msgid "The file could not be opened."
+msgstr ""
+
+#: src/Pricing/Csv/RuleImporter.php:108
+msgid "The header row does not name any columns this importer understands. Download the template and start from that."
+msgstr ""
+
+#. translators: %s: the value found in the file.
+#: src/Pricing/Csv/RuleImporter.php:157
+#, php-format
+msgid "“%s” is not a scope this store knows about."
+msgstr ""
+
+#: src/Pricing/Csv/RuleImporter.php:188
+msgid "The price is missing or is not a number."
+msgstr ""
+
+#: src/Pricing/Csv/RuleImporter.php:258
+msgid "This scope needs something in the “scope” column."
+msgstr ""
+
+#. translators: %s: the tier named in the file.
+#: src/Pricing/Csv/RuleImporter.php:267
+#, php-format
+msgid "There is no price tier called “%s”. Add it under Settings first."
+msgstr ""
+
+#. translators: %s: the customer named in the file.
+#: src/Pricing/Csv/RuleImporter.php:284
+#, php-format
+msgid "No customer matches “%s”."
+msgstr ""
+
+#: src/Pricing/Csv/RuleImporter.php:304
+msgid "Company-scoped rules need the Companies module switched on."
+msgstr ""
+
+#. translators: %s: the company named in the file.
+#: src/Pricing/Csv/RuleImporter.php:332
+#, php-format
+msgid "More than one company is called “%s”. Use its numeric id instead."
+msgstr ""
+
+#. translators: %s: the company named in the file.
+#: src/Pricing/Csv/RuleImporter.php:338
+#, php-format
+msgid "No company matches “%s”."
+msgstr ""
+
+#: src/Pricing/Csv/RuleImporter.php:351
+msgid "Give a product or a category, not both."
+msgstr ""
+
+#. translators: %s: the SKU or id named in the file.
+#: src/Pricing/Csv/RuleImporter.php:364
+#, php-format
+msgid "No product matches “%s”."
+msgstr ""
+
+#. translators: %s: the category named in the file.
+#: src/Pricing/Csv/RuleImporter.php:388
+#, php-format
+msgid "No product category matches “%s”."
+msgstr ""
+
+#. translators: %s: the date found in the file.
+#: src/Pricing/Csv/RuleImporter.php:434
+#, php-format
+msgid "“%s” is not a date this importer can read. Use YYYY-MM-DD."
+msgstr ""
+
+#: src/Pricing/PriceGate.php:102
+msgid "Show prices to everyone"
+msgstr ""
+
+#: src/Pricing/PriceGate.php:103
+msgid "Hide prices from visitors who are not signed in"
+msgstr ""
+
+#: src/Pricing/PriceGate.php:104
+msgid "Hide prices from visitors who are not signed in, and from accounts awaiting approval"
+msgstr ""
+
+#: src/Pricing/PriceGate.php:189
+msgid "Pricing is available once your account has been approved."
+msgstr ""
+
+#: src/Pricing/PriceGate.php:190
+msgid "Sign in for pricing"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:266
+#: src/Pricing/PricingModule.php:265
+msgid "Everyone"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:267
+msgid "One customer"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:268
+msgid "One company"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:269
+msgid "A price tier"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:270
+msgid "Volume break"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:282
+msgid "Fixed price"
+msgstr ""
+
+#: src/Pricing/PriceRule.php:283
+msgid "Percentage off"
+msgstr ""
+
+#: src/Pricing/PricingModule.php:99
+msgid "Negotiated prices per customer, per company and per price tier, with volume breaks and optional price gating."
+msgstr ""
+
+#: src/Pricing/PricingModule.php:163
+msgid "Price tiers"
+msgstr ""
+
+#: src/Pricing/PricingModule.php:164
+msgid "The named bands a company can sit on. A company is put on one from its own edit screen, and a rule scoped to a tier prices everyone on it."
+msgstr ""
+
+#: src/Pricing/PricingModule.php:170
+msgid "One per line, as <code>slug|Label</code> — for example <code>trade|Trade</code>. Removing a tier does not delete rules that name it; those simply stop matching."
+msgstr ""
+
+#: src/Pricing/PricingModule.php:180
+msgid "Price visibility"
+msgstr ""
+
+#: src/Pricing/PricingModule.php:181
+msgid "Trade stores often show the catalogue publicly but not the prices. This is off by default so switching the module on never changes what your existing visitors see."
+msgstr ""
+
+#: src/Pricing/PricingModule.php:186
+msgid "Who can see prices"
+msgstr ""
+
+#: src/Pricing/PricingModule.php:187
+msgid "A product whose price is hidden cannot be added to the cart either."
+msgstr ""
+
+#: src/Pricing/PricingModule.php:194
+msgid "Show volume breaks on the product page"
+msgstr ""
+
+#: src/Pricing/PricingModule.php:195
+msgid "Lists the quantities at which the price drops, at the prices this customer would actually pay."
+msgstr ""
+
+#: src/Pricing/PricingModule.php:266
+msgid "Everyone, at quantity"
+msgstr ""
+
+#. translators: %s: a price tier name.
+#: src/Pricing/PricingModule.php:269
+#, php-format
+msgid "Tier: %s"
+msgstr ""
+
+#. translators: %s: a user id that no longer resolves.
+#: src/Pricing/PricingModule.php:299
+#, php-format
+msgid "Missing customer #%s"
+msgstr ""
+
+#. translators: %s: a company id that no longer resolves.
+#: src/Pricing/PricingModule.php:313
+#, php-format
+msgid "Missing company #%s"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:70
+#: src/Quotes/Admin/QuoteAdmin.php:78
+#: src/Quotes/Admin/QuoteAdmin.php:122
+#: src/Quotes/Frontend/ProductButtons.php:278
+#: src/Quotes/Frontend/ProductButtons.php:285
+#: src/Quotes/QuotesModule.php:129
+msgid "Quotes"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:108
+#: src/Quotes/Admin/QuoteAdmin.php:142
+msgid "You do not have permission to work with quotes."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:129
+msgid "Search by email"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:151
+#: src/Quotes/Admin/QuoteEditScreen.php:48
+msgid "That quote no longer exists."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:179
+msgid "Saved. Nothing has been sent to the customer yet."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:192
+msgid "Quote sent. The customer can accept it from their own copy."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:210
+#: src/Quotes/Admin/QuoteAdmin.php:257
+msgid "Quote from quantity"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:212
+msgid "Orders of this many or more go through a quote instead of the cart. Set 1 to make this product quote-only. Leave empty to use the category or store setting."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteAdmin.php:259
+msgid "Applies to every product in this category that does not set its own."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:77
+msgid "Save without sending"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:81
+msgid "Save and send to the customer"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:89
+msgid "← Back to quotes"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:106
+#: src/Quotes/Admin/QuoteListTable.php:61
+#: templates/emails/quote-admin-notice.php:32
+msgid "From"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:111
+msgid "Account"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:111
+msgid "Guest — no account yet"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:114
+#: src/Quotes/QuoteManager.php:389
+#: templates/quotes/my-quotes.php:35
+msgid "Requested"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:117
+msgid "Priced"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:133
+msgid "What they said"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:148
+#: templates/emails/quote-admin-notice.php:41
+msgid "Attachments"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:162
+#: src/Quotes/Admin/QuoteListTable.php:62
+#: templates/emails/quote-admin-notice.php:36
+#: templates/quotes/my-quotes.php:36
+msgid "Lines"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:165
+#: templates/bulk-order/pad.php:96
+#: templates/bulk-order/summary.php:32
+#: templates/quotes/basket.php:59
+#: templates/quotes/quote.php:63
+msgid "Item"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:167
+#: templates/bulk-order/pad.php:98
+#: templates/pricing/volume-tiers.php:29
+#: templates/quotes/quote.php:66
+msgid "Price each"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:168
+msgid "Line total"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:191
+msgid "Not in the catalogue"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:212
+msgid "suggested from their pricing"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:255
+msgid "Good until"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:257
+msgid "Required before a quote can be sent. After this date the customer can no longer accept it, and a daily job marks it expired."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:262
+msgid "Internal notes"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteEditScreen.php:264
+msgid "The customer never sees these."
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:60
+#: templates/quotes/my-quotes.php:34
+msgid "Quote"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:65
+msgid "Dates"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:163
+#: templates/emails/quote-admin-notice.php:58
+msgid "Price it"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:163
+msgid "Open"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:200
+msgid "Not priced"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:210
+msgid "past its expiry"
+msgstr ""
+
+#. translators: %s: a date.
+#: src/Quotes/Admin/QuoteListTable.php:220
+#, php-format
+msgid "Asked %s"
+msgstr ""
+
+#. translators: %s: a date.
+#: src/Quotes/Admin/QuoteListTable.php:225
+#, php-format
+msgid "Expires %s"
+msgstr ""
+
+#: src/Quotes/Admin/QuoteListTable.php:241
+msgid "No quote requests yet."
+msgstr ""
+
+#: src/Quotes/Attachments.php:135
+msgid "That kind of file is not accepted. Send a PDF, an image, a drawing or a spreadsheet."
+msgstr ""
+
+#: src/Quotes/Frontend/BasketPage.php:88
+#: src/Quotes/QuoteItem.php:160
+msgid "Unnamed item"
+msgstr ""
+
+#: src/Quotes/Frontend/BasketPage.php:121
+msgid "Your quote basket has been updated."
+msgstr ""
+
+#: src/Quotes/Frontend/BasketPage.php:129
+msgid "That line was removed."
+msgstr ""
+
+#: src/Quotes/Frontend/BasketPage.php:150
+msgid "There is nothing in your quote basket."
+msgstr ""
+
+#: src/Quotes/Frontend/BasketPage.php:156
+#: src/Quotes/Frontend/ProductButtons.php:80
+#: src/Quotes/Frontend/ProductButtons.php:221
+#: src/Quotes/Frontend/RequestPage.php:89
+#: templates/quotes/basket.php:116
+msgid "Please sign in to request a quote."
+msgstr ""
+
+#. translators: %s: a quote reference, e.g. Q-00007.
+#: src/Quotes/Frontend/BasketPage.php:187
+#, php-format
+msgid "Thank you — your request %s is with us. We will email you as soon as it is priced."
+msgstr ""
+
+#: src/Quotes/Frontend/ProductButtons.php:95
+msgid "That product could not be found."
+msgstr ""
+
+#. translators: 1: quantity, 2: product name, 3: opening link tag, 4: closing link tag.
+#: src/Quotes/Frontend/ProductButtons.php:105
+#, php-format
+msgid "%1$d × %2$s added to your quote. %3$sView your quote basket%4$s"
+msgstr ""
+
+#. translators: 1: quantity, 2: product name, 3: opening link tag, 4: closing link tag.
+#: src/Quotes/Frontend/ProductButtons.php:232
+#, php-format
+msgid "At %1$d, %2$s is quoted rather than sold from the shelf — we have put it in your quote basket instead. %3$sReview and send your request%4$s"
+msgstr ""
+
+#: src/Quotes/Frontend/ProductButtons.php:234
+msgid "that item"
+msgstr ""
+
+#: src/Quotes/Frontend/ProductButtons.php:252
+#: src/Quotes/QuotesModule.php:312
+msgid "Quote basket"
+msgstr ""
+
+#: src/Quotes/Frontend/QuoteViewPage.php:120
+msgid "That quote could not be found."
+msgstr ""
+
+#: src/Quotes/Frontend/QuoteViewPage.php:130
+msgid "You do not have permission to act on this quote."
+msgstr ""
+
+#. translators: %s: a quote reference.
+#: src/Quotes/Frontend/QuoteViewPage.php:163
+#, php-format
+msgid "Thank you — quote %s is now an order at the prices we quoted."
+msgstr ""
+
+#: src/Quotes/Frontend/QuoteViewPage.php:189
+msgid "Thank you for letting us know. Get in touch any time if things change."
+msgstr ""
+
+#: src/Quotes/Frontend/QuoteViewPage.php:205
+#: src/Quotes/QuoteManager.php:498
+msgid "Please sign in before saving this quote to your account."
+msgstr ""
+
+#: src/Quotes/Frontend/QuoteViewPage.php:218
+msgid "This quote is now saved to your account."
+msgstr ""
+
+#: src/Quotes/Frontend/RequestPage.php:61
+msgid "Please sign in to ask us for a price."
+msgstr ""
+
+#: src/Quotes/Frontend/RequestPage.php:103
+msgid "Tell us what you are looking for and we will price it."
+msgstr ""
+
+#: src/Quotes/Frontend/RequestPage.php:110
+msgid "Added to your quote basket. Add anything else you need, then send it over."
+msgstr ""
+
+#. translators: %s: a quote reference, e.g. Q-00007.
+#: src/Quotes/QuoteMailer.php:50
+#, php-format
+msgid "We have your request for a price (%s)"
+msgstr ""
+
+#. translators: %s: a quote reference.
+#: src/Quotes/QuoteMailer.php:78
+#, php-format
+msgid "New quote request: %s"
+msgstr ""
+
+#. translators: %s: a quote reference.
+#: src/Quotes/QuoteMailer.php:101
+#, php-format
+msgid "Your quote is ready (%s)"
+msgstr ""
+
+#. translators: %s: a quote reference.
+#: src/Quotes/QuoteMailer.php:124
+#, php-format
+msgid "Your quote has expired (%s)"
+msgstr ""
+
+#. translators: 1: a quote reference, 2: what the customer decided.
+#: src/Quotes/QuoteMailer.php:152
+#, php-format
+msgid "Quote %1$s was %2$s"
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:63
+msgid "There is nothing to ask a price for."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:77
+msgid "Please give us an email address so we can send your quote."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:108
+msgid "Your request could not be saved. Please try again."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:166
+msgid "The quote could not be saved."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:180
+msgid "Every line needs a price before this can be sent."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:184
+msgid "Give the quote an expiry date before sending it."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:213
+msgid "That quote has expired. Ask us for a fresh one."
+msgstr ""
+
+#. translators: %s: the customer's reason for declining.
+#: src/Quotes/QuoteManager.php:250
+#, php-format
+msgid "Declined by the customer: %s"
+msgstr ""
+
+#. translators: 1: current status, 2: attempted status.
+#: src/Quotes/QuoteManager.php:300
+#, php-format
+msgid "A quote that is %1$s cannot become %2$s."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:323
+msgid "That change could not be saved."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:362
+msgid "WooCommerce is not available."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:368
+msgid "The order could not be created."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:392
+#: templates/bulk-order/pad.php:94
+#: templates/bulk-order/pad.php:109
+#: templates/bulk-order/pad.php:155
+#: templates/bulk-order/summary.php:31
+#: templates/quotes/request-form.php:37
+msgid "Part number"
+msgstr ""
+
+#. translators: %s: a quote reference, e.g. Q-00007.
+#: src/Quotes/QuoteManager.php:405
+#, php-format
+msgid "Created from quote %s, at the quoted prices."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:411
+msgid "Awaiting payment against an accepted quote."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:492
+msgid "This quote already belongs to an account."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:505
+msgid "This quote does not have a valid email address."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:509
+msgid "Please sign in with the email address used for this quote."
+msgstr ""
+
+#: src/Quotes/QuoteManager.php:518
+msgid "The quote could not be saved to your account. Please try again."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:136
+msgid "Requests for a price — from the catalogue or in free text, from customers or guests — priced by you and accepted into a real order."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:213
+msgid "How quoting works here"
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:214
+msgid "The statuses a quote moves through are fixed in code, because a wrong move here would strand real requests. What is set below is everything around them."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:219
+msgid "Quotes are good for"
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:220
+msgid "Days. Used to fill in the expiry date when you price a quote; you can always change it on the quote itself."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:232
+msgid "Quote anything ordered in quantities of"
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:233
+msgid "Store-wide. Zero turns it off. A product or a category can set its own, and the most specific wins."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:244
+msgid "Let people request a quote without an account"
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:245
+msgid "They give an email address and get a link back to their quote. They can turn it into an account later, from that page."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:253
+msgid "The customer is always told when their request arrives, when it is priced, and when it expires."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:258
+msgid "Email the shop about new requests and decisions"
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:259
+msgid "Otherwise nothing tells you a request is waiting."
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:313
+#: templates/quotes/my-quotes.php:25
+msgid "Request a quote"
+msgstr ""
+
+#: src/Quotes/QuotesModule.php:314
+msgid "Your quote"
+msgstr ""
+
+#: src/Quotes/QuoteStatus.php:67
+#: templates/quotes/my-quotes.php:57
+msgid "Awaiting a price"
+msgstr ""
+
+#: src/Quotes/QuoteStatus.php:68
+msgid "Quoted"
+msgstr ""
+
+#: src/Quotes/QuoteStatus.php:69
+msgid "Accepted"
+msgstr ""
+
+#: src/Quotes/QuoteStatus.php:70
+msgid "Declined"
+msgstr ""
+
+#: src/Quotes/QuoteStatus.php:71
+msgid "Expired"
+msgstr ""
+
+#: src/Quotes/QuoteStatus.php:72
+msgid "Ordered"
+msgstr ""
+
+#. translators: 1: a person's name, 2: a company name.
+#: src/Reps/Attribution.php:114
+#, php-format
+msgid "Placed by %1$s on behalf of %2$s."
+msgstr ""
+
+#. translators: %s: a person's name.
+#: src/Reps/Attribution.php:159
+#, php-format
+msgid "Requested by %s on the customer’s behalf."
+msgstr ""
+
+#. translators: %s: a person's name.
+#: src/Reps/Attribution.php:211
+#, php-format
+msgid "%s (on your behalf)"
+msgstr ""
+
+#: src/Reps/Attribution.php:239
+msgid "Ordered for"
+msgstr ""
+
+#. translators: %s: a company name.
+#: src/Reps/Frontend/Banner.php:125
+#, php-format
+msgid "You are currently ordering on behalf of %s."
+msgstr ""
+
+#: src/Reps/Frontend/Banner.php:130
+#: templates/reps/banner.php:36
+msgid "Stop"
+msgstr ""
+
+#. translators: %s: a company name.
+#: src/Reps/Frontend/Banner.php:152
+#, php-format
+msgid "Ordering for: %s"
+msgstr ""
+
+#: src/Reps/Frontend/Switcher.php:118
+#: src/Reps/Frontend/Switcher.php:125
+msgid "Order for a customer"
+msgstr ""
+
+#: src/Reps/Frontend/Switcher.php:155
+msgid "Ordering on a customer’s behalf is not available on your account."
+msgstr ""
+
+#: src/Reps/Frontend/Switcher.php:194
+#: src/Reps/RepSession.php:115
+msgid "You do not have permission to order on a company’s behalf."
+msgstr ""
+
+#: src/Reps/Frontend/Switcher.php:206
+msgid "You are ordering as yourself again. Your basket has been emptied."
+msgstr ""
+
+#. translators: %s: a company name.
+#: src/Reps/Frontend/Switcher.php:228
+#, php-format
+msgid "You are now ordering for %s. Prices, quotes and credit are theirs, and every order will say you placed it."
+msgstr ""
+
+#. translators: 1: a company name, 2: its status, e.g. "Suspended".
+#: src/Reps/RepSession.php:133
+#, php-format
+msgid "%1$s is %2$s, so orders cannot be placed for it."
+msgstr ""
+
+#: src/Reps/RepSession.php:155
+msgid "You cannot order for that company."
+msgstr ""
+
+#: src/Reps/RepSession.php:162
+msgid "That switch could not be made."
+msgstr ""
+
+#: src/Reps/RepsModule.php:93
+msgid "Rep ordering"
+msgstr ""
+
+#: src/Reps/RepsModule.php:100
+msgid "Lets staff order on a customer’s behalf at that customer’s prices, with a standing reminder of whose account they are in and both names on every order."
+msgstr ""
+
+#: src/Reps/RepsModule.php:159
+msgid "Ordering for a customer"
+msgstr ""
+
+#: src/Reps/RepsModule.php:160
+msgid "Who may do it is a capability — ofbcore_order_as_customer — held by administrators and shop managers by default, and grantable to any role a project invents. What a rep may do once switched is fixed in code, because a switch that could hand over account management would be a way around the company’s own permission grid."
+msgstr ""
+
+#: src/Reps/RepsModule.php:165
+msgid "Empty the basket when switching"
+msgstr ""
+
+#: src/Reps/RepsModule.php:166
+msgid "Strongly recommended. A basket carried across a switch is priced for the wrong customer and can be checked out against the wrong credit account."
+msgstr ""
+
+#: src/Reps/RepsModule.php:172
+msgid "Add an order note naming the rep"
+msgstr ""
+
+#: src/Reps/RepsModule.php:173
+msgid "The attribution is stored on the order either way; this also writes it into the order’s notes, where it shows in the customer-facing history."
+msgstr ""
+
+#: src/Settings/SettingsPage.php:96
+#: src/Settings/SettingsPage.php:352
+msgid "wpfy B2B Wholesale Settings"
+msgstr ""
+
+#: src/Settings/SettingsPage.php:214
+msgid "You do not have permission to change these settings."
+msgstr ""
+
+#: src/Settings/SettingsPage.php:224
+msgid "Those settings could not be saved. Please reload the page and try again."
+msgstr ""
+
+#: src/Settings/SettingsPage.php:404
+msgid "No modules are installed yet. wpfy B2B Wholesale is running as a foundation only — nothing has been added to your storefront."
+msgstr ""
+
+#: src/Settings/SettingsPage.php:405
+msgid "There is nothing to configure on this tab yet."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:131
+msgid "General"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:136
+msgid "Presentation"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:137
+msgid "Structural styles are always loaded so features work correctly. Only the presentational layer is optional."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:142
+msgid "Load wpfy B2B Wholesale’s own styles on the storefront"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:143
+msgid "Turn this off if your theme styles wpfy B2B Wholesale itself."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:150
+msgid "Logging"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:151
+msgid "Errors are always recorded. Everything below error level is recorded only while debug logging is on."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:156
+msgid "Enable debug logging"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:157
+msgid "Writes to a protected directory inside your uploads folder. Leave off in normal operation."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:163
+msgid "Keep logs for"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:164
+msgid "Days. Older log files are deleted automatically once a day."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:177
+msgid "Data"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:178
+msgid "wpfy B2B Wholesale never removes your data when it is deactivated."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:183
+msgid "Delete all wpfy B2B Wholesale data when the plugin is deleted"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:184
+msgid "Off by default. When on, deleting the plugin permanently drops its tables and settings. This cannot be undone."
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:210
+msgid "(Required — this module cannot be switched off.)"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:219
+msgid "Modules"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:224
+msgid "Active modules"
+msgstr ""
+
+#: src/Settings/SettingsSchema.php:225
+msgid "A module that is switched off adds no code to your site at all — it does not run and check a setting, it simply is not there."
+msgstr ""
+
+#: src/Support/PrivateFiles.php:87
+msgid "That kind of file is not accepted."
+msgstr ""
+
+#: src/Support/PrivateFiles.php:94
+msgid "Files cannot be stored on this site right now."
+msgstr ""
+
+#: src/Support/PrivateFiles.php:142
+msgid "That file could not be saved."
+msgstr ""
+
+#: templates/account/registration-fields.php:33
+msgid "Who is this account for?"
+msgstr ""
+
+#: templates/account/registration-fields.php:69
+msgid "Tax / VAT registration number"
+msgstr ""
+
+#: templates/account/registration-fields.php:84
+msgid "We check company accounts before activating them. You can sign in and browse straight away; ordering opens once we have approved you."
+msgstr ""
+
+#: templates/bulk-order/pad.php:35
+msgid "Some rows of that file could not be read:"
+msgstr ""
+
+#. translators: 1: a line number in the uploaded file, 2: the reason.
+#: templates/bulk-order/pad.php:42
+#, php-format
+msgid "Line %1$d — %2$s"
+msgstr ""
+
+#: templates/bulk-order/pad.php:71
+msgid "Already have it in a spreadsheet?"
+msgstr ""
+
+#: templates/bulk-order/pad.php:74
+msgid "Upload a CSV with a part-number column and a quantity column. We will read it into the pad below so you can check it before anything is added."
+msgstr ""
+
+#: templates/bulk-order/pad.php:78
+msgid "Order file"
+msgstr ""
+
+#: templates/bulk-order/pad.php:80
+msgid "Read the file"
+msgstr ""
+
+#: templates/bulk-order/pad.php:81
+msgid "Download a template"
+msgstr ""
+
+#: templates/bulk-order/pad.php:95
+#: templates/bulk-order/pad.php:113
+#: templates/bulk-order/pad.php:159
+#: templates/bulk-order/summary.php:33
+#: templates/pricing/volume-tiers.php:28
+#: templates/quotes/basket.php:60
+#: templates/quotes/basket.php:78
+#: templates/quotes/quote.php:64
+msgid "Quantity"
+msgstr ""
+
+#: templates/bulk-order/pad.php:146
+#: templates/bulk-order/pad.php:170
+msgid "Remove this row"
+msgstr ""
+
+#: templates/bulk-order/pad.php:188
+msgid "Add all to my order"
+msgstr ""
+
+#: templates/bulk-order/pad.php:189
+msgid "Browse the catalogue instead"
+msgstr ""
+
+#: templates/bulk-order/pad.php:193
+msgid "Lines above a quantity we quote rather than sell from the shelf go to your quote basket instead of your cart. We will tell you which ones."
+msgstr ""
+
+#: templates/bulk-order/summary.php:17
+msgid "In your cart"
+msgstr ""
+
+#: templates/bulk-order/summary.php:19
+msgid "Not added"
+msgstr ""
+
+#: templates/bulk-order/summary.php:25
+msgid "What happened to your last list"
+msgstr ""
+
+#: templates/bulk-order/summary.php:34
+msgid "Where it went"
+msgstr ""
+
+#: templates/bulk-order/summary.php:61
+msgid "Go to the cart"
+msgstr ""
+
+#: templates/bulk-order/summary.php:65
+msgid "Review your quote basket"
+msgstr ""
+
+#: templates/bulk-order/unavailable.php:25
+#: templates/quotes/sign-in.php:21
+msgid "Sign in"
+msgstr ""
+
+#: templates/catalog/documents.php:42
+msgid "(locked)"
+msgstr ""
+
+#: templates/catalog/documents.php:53
+msgid "Sign in to your trade account"
+msgstr ""
+
+#. translators: %s: company status, e.g. "Pending approval".
+#: templates/company/details.php:33
+#, php-format
+msgid "This account is currently %s. Ordering is unavailable until it is active."
+msgstr ""
+
+#: templates/company/details.php:42
+msgid "Your role"
+msgstr ""
+
+#: templates/company/details.php:51
+msgid "Your spending limit"
+msgstr ""
+
+#: templates/company/details.php:56
+msgid "Credit available"
+msgstr ""
+
+#. translators: 1: credit remaining, 2: total credit limit.
+#: templates/company/details.php:61
+#, php-format
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: templates/company/invite-form.php:20
+msgid "Invite a colleague"
+msgstr ""
+
+#: templates/company/invite-form.php:23
+msgid "They get an email with a link that adds them to this company. The link only works for the address you send it to."
+msgstr ""
+
+#: templates/company/invite-form.php:55
+msgid "Optional. Leave empty for no personal cap."
+msgstr ""
+
+#: templates/company/members.php:29
+msgid "Name"
+msgstr ""
+
+#: templates/company/members.php:46
+msgid "(you)"
+msgstr ""
+
+#: templates/company/members.php:119
+msgid "Cancel invitation"
+msgstr ""
+
+#. translators: %s: company name.
+#: templates/company/my-company.php:34
+#, php-format
+msgid "You are viewing this account as %s."
+msgstr ""
+
+#: templates/company/no-company.php:17
+msgid "Your account is not linked to a company."
+msgstr ""
+
+#. translators: %s: company name.
+#: templates/emails/company-invite.php:25
+#, php-format
+msgid "You have been invited to join %s"
+msgstr ""
+
+#. translators: 1: company name, 2: store name, 3: role name.
+#: templates/emails/company-invite.php:37
+#, php-format
+msgid "%1$s has invited you to buy on their account at %2$s as a %3$s."
+msgstr ""
+
+#: templates/emails/company-invite.php:50
+msgid "Accept the invitation"
+msgstr ""
+
+#. translators: %s: the email address the invitation was sent to.
+#: templates/emails/company-invite.php:58
+#, php-format
+msgid "Sign in as %s to accept, or create an account with that address. The invitation only works for that address."
+msgstr ""
+
+#. translators: %d: number of days the invitation stays valid.
+#: templates/emails/company-invite.php:68
+#, php-format
+msgid "This link expires in %d day."
+msgid_plural "This link expires in %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/emails/company-invite.php:75
+msgid "If you were not expecting this, you can ignore this email — nothing happens until you accept."
+msgstr ""
+
+#: templates/emails/quote-admin-notice.php:20
+msgid "A quote request is waiting"
+msgstr ""
+
+#: templates/emails/quote-decision.php:24
+msgid "A quote was accepted"
+msgstr ""
+
+#: templates/emails/quote-decision.php:25
+msgid "A quote was declined"
+msgstr ""
+
+#. translators: 1: a quote reference, 2: the requester's name.
+#: templates/emails/quote-decision.php:35
+#, php-format
+msgid "%1$s, from %2$s."
+msgstr ""
+
+#. translators: %s: the quoted total.
+#: templates/emails/quote-decision.php:47
+#, php-format
+msgid "It is now an order for %s, awaiting payment."
+msgstr ""
+
+#: templates/emails/quote-decision.php:60
+msgid "Open the quote"
+msgstr ""
+
+#: templates/emails/quote-expired.php:20
+msgid "Your quote has expired"
+msgstr ""
+
+#. translators: %s: a quote reference.
+#: templates/emails/quote-expired.php:30
+#, php-format
+msgid "The price we gave you on %s has now lapsed."
+msgstr ""
+
+#: templates/emails/quote-expired.php:37
+msgid "Nothing is lost — reply to this email and we will price it again at today’s costs."
+msgstr ""
+
+#: templates/emails/quote-expired.php:42
+msgid "See what was on it"
+msgstr ""
+
+#: templates/emails/quote-received.php:24
+msgid "Thanks — we have your request"
+msgstr ""
+
+#. translators: 1: a quote reference, 2: number of lines.
+#: templates/emails/quote-received.php:34
+#, php-format
+msgid "Your request %1$s is with us — %2$d line to price."
+msgid_plural "Your request %1$s is with us — %2$d lines to price."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/emails/quote-received.php:46
+msgid "View your request"
+msgstr ""
+
+#: templates/emails/quote-received.php:52
+msgid "Keep this email — that link opens your quote at any time, without signing in. You can turn it into an account from that page whenever you like."
+msgstr ""
+
+#: templates/emails/quote-received.php:70
+msgid "We will email you as soon as it is priced."
+msgstr ""
+
+#: templates/emails/quote-sent.php:20
+msgid "Your quote is ready"
+msgstr ""
+
+#. translators: %s: a quote reference.
+#: templates/emails/quote-sent.php:30
+#, php-format
+msgid "We have priced %s for you."
+msgstr ""
+
+#. translators: %s: a date.
+#: templates/emails/quote-sent.php:61
+#, php-format
+msgid "This price is good until %s."
+msgstr ""
+
+#: templates/emails/quote-sent.php:73
+msgid "View and accept your quote"
+msgstr ""
+
+#: templates/emails/quote-sent.php:78
+msgid "Accepting turns it into an order at exactly these prices. If anything is not right, just reply to this email."
+msgstr ""
+
+#: templates/emails/registration-admin-notice.php:22
+msgid "A company has registered"
+msgstr ""
+
+#: templates/emails/registration-admin-notice.php:29
+msgid "A new trade account is waiting to be reviewed."
+msgstr ""
+
+#: templates/emails/registration-admin-notice.php:38
+msgid "Tax / VAT"
+msgstr ""
+
+#: templates/emails/registration-admin-notice.php:52
+msgid "Review the application"
+msgstr ""
+
+#: templates/emails/registration-admin-notice.php:57
+msgid "Until it is approved, this account can browse but cannot order."
+msgstr ""
+
+#: templates/emails/registration-approved.php:21
+msgid "Your account is open"
+msgstr ""
+
+#. translators: %s: the recipient's first name or login.
+#: templates/emails/registration-approved.php:31
+#: templates/emails/registration-received.php:30
+#: templates/emails/registration-rejected.php:31
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#. translators: 1: company name, 2: store name.
+#: templates/emails/registration-approved.php:41
+#, php-format
+msgid "Good news — the trade account for %1$s at %2$s has been approved. You can place orders straight away."
+msgstr ""
+
+#: templates/emails/registration-approved.php:53
+msgid "Go to your account"
+msgstr ""
+
+#: templates/emails/registration-approved.php:58
+msgid "Your colleagues can be added from the “My Company” page in your account, so they order on the same terms."
+msgstr ""
+
+#: templates/emails/registration-received.php:20
+msgid "Thanks — we have your application"
+msgstr ""
+
+#. translators: 1: company name, 2: store name.
+#: templates/emails/registration-received.php:40
+#, php-format
+msgid "We have received your application to open a trade account for %1$s at %2$s."
+msgstr ""
+
+#: templates/emails/registration-received.php:48
+msgid "Someone will review it shortly. In the meantime you can sign in and browse the catalogue — ordering opens as soon as your account is approved, and we will email you the moment it is."
+msgstr ""
+
+#: templates/emails/registration-received.php:65
+msgid "If any of that is wrong, just reply to this email and we will put it right."
+msgstr ""
+
+#: templates/emails/registration-rejected.php:21
+msgid "About your account application"
+msgstr ""
+
+#. translators: 1: company name, 2: store name.
+#: templates/emails/registration-rejected.php:41
+#, php-format
+msgid "Thank you for applying for a trade account for %1$s at %2$s. We are not able to open it at the moment."
+msgstr ""
+
+#: templates/emails/registration-rejected.php:52
+msgid "Why"
+msgstr ""
+
+#: templates/emails/registration-rejected.php:60
+msgid "If you think we have got this wrong, or you can send us what is missing, reply to this email and we will take another look. Your details are kept, so nothing has to be filled in twice."
+msgstr ""
+
+#: templates/emails/registration-rejected.php:64
+msgid "You can still sign in and browse; only ordering on account is unavailable."
+msgstr ""
+
+#: templates/pricing/volume-tiers.php:21
+msgid "Buy more, pay less"
+msgstr ""
+
+#: templates/pricing/volume-tiers.php:25
+msgid "Price per unit at each quantity"
+msgstr ""
+
+#. translators: %d: the quantity a price break starts at.
+#: templates/pricing/volume-tiers.php:39
+#, php-format
+msgid "%d or more"
+msgstr ""
+
+#: templates/quotes/add-to-quote.php:26
+msgid "Quantity to quote"
+msgstr ""
+
+#: templates/quotes/add-to-quote.php:38
+#: templates/quotes/basket.php:150
+msgid "Request a price"
+msgstr ""
+
+#: templates/quotes/add-to-quote.php:38
+msgid "Add to quote"
+msgstr ""
+
+#. translators: %d: the quantity at which orders are quoted.
+#: templates/quotes/add-to-quote.php:46
+#, php-format
+msgid "Ordering %d or more? We quote those."
+msgstr ""
+
+#. translators: %d: number of items awaiting a quote request.
+#: templates/quotes/basket-link.php:24
+#, php-format
+msgid "%d item in your quote basket"
+msgid_plural "%d items in your quote basket"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/quotes/basket.php:28
+msgid "There is nothing in your quote basket yet."
+msgstr ""
+
+#: templates/quotes/basket.php:32
+msgid "Browse the catalogue"
+msgstr ""
+
+#: templates/quotes/basket.php:33
+msgid "Ask about something else"
+msgstr ""
+
+#: templates/quotes/basket.php:73
+msgid "Not in the catalogue — we will price it for you."
+msgstr ""
+
+#: templates/quotes/basket.php:103
+msgid "Update quantities"
+msgstr ""
+
+#: templates/quotes/basket.php:107
+msgid "Send it to us"
+msgstr ""
+
+#: templates/quotes/basket.php:120
+msgid "Your email address"
+msgstr ""
+
+#: templates/quotes/basket.php:123
+msgid "We send your quote here, with a link that opens it any time. No account needed."
+msgstr ""
+
+#: templates/quotes/basket.php:130
+msgid "Anything we should know?"
+msgstr ""
+
+#: templates/quotes/basket.php:132
+msgid "Delivery dates, tolerances, a project reference — whatever helps us price it properly."
+msgstr ""
+
+#: templates/quotes/basket.php:136
+msgid "Drawings or specifications"
+msgstr ""
+
+#. translators: %s: the largest accepted file size.
+#: templates/quotes/basket.php:142
+#, php-format
+msgid "PDFs, images, drawings or spreadsheets, up to %s each. Only we can see them."
+msgstr ""
+
+#: templates/quotes/basket.php:156
+msgid "Keep browsing"
+msgstr ""
+
+#: templates/quotes/basket.php:157
+msgid "Add something not in the catalogue"
+msgstr ""
+
+#: templates/quotes/my-quotes.php:22
+msgid "You have not asked us for a price yet."
+msgstr ""
+
+#: templates/quotes/my-quotes.php:66
+msgid "Accept or decline"
+msgstr ""
+
+#: templates/quotes/my-quotes.php:76
+msgid "Request another quote"
+msgstr ""
+
+#: templates/quotes/not-found.php:17
+msgid "That quote is not available. If you followed a link from an email, it may have been replaced by a newer one."
+msgstr ""
+
+#. translators: %s: a date.
+#: templates/quotes/quote.php:40
+#, php-format
+msgid "Good until %s"
+msgstr ""
+
+#: templates/quotes/quote.php:51
+msgid "We have your request and are working out a price. You will get an email as soon as it is ready."
+msgstr ""
+
+#: templates/quotes/quote.php:55
+msgid "This quote has passed its expiry date. Get in touch and we will price it again."
+msgstr ""
+
+#: templates/quotes/quote.php:101
+msgid "What you told us"
+msgstr ""
+
+#: templates/quotes/quote.php:108
+msgid "Your attachments"
+msgstr ""
+
+#: templates/quotes/quote.php:124
+msgid "Ready to go ahead?"
+msgstr ""
+
+#: templates/quotes/quote.php:127
+msgid "Accepting turns this into an order at exactly these prices, and takes you to payment."
+msgstr ""
+
+#: templates/quotes/quote.php:135
+msgid "Accept this quote"
+msgstr ""
+
+#: templates/quotes/quote.php:145
+msgid "Not this time? Tell us why, if you like."
+msgstr ""
+
+#: templates/quotes/quote.php:149
+msgid "Decline"
+msgstr ""
+
+#: templates/quotes/quote.php:156
+msgid "Save this to an account"
+msgstr ""
+
+#. translators: %s: the email address the quote was sent to.
+#: templates/quotes/quote.php:164
+#, php-format
+msgid "Sign in or register on the store account page using %s, then return to this quote to save it."
+msgstr ""
+
+#. translators: %s: the email address the quote was sent to.
+#: templates/quotes/quote.php:170
+#, php-format
+msgid "Sign in on the store account page using %s, then return to this quote. If you do not have an account, contact the store."
+msgstr ""
+
+#: templates/quotes/quote.php:176
+msgid "Go to My Account"
+msgstr ""
+
+#. translators: %s: the email address the quote was sent to.
+#: templates/quotes/quote.php:182
+#, php-format
+msgid "This account uses a different email. Sign out and sign in with %s to save this quote. If you do not have an account for that email, contact the store."
+msgstr ""
+
+#: templates/quotes/quote.php:189
+msgid "Your signed-in account uses the email address for this quote."
+msgstr ""
+
+#: templates/quotes/quote.php:196
+msgid "Save quote to my account"
+msgstr ""
+
+#: templates/quotes/request-form.php:21
+msgid "Not in the catalogue? Describe what you need and we will price it. A drawing or a part number helps, but neither is required."
+msgstr ""
+
+#: templates/quotes/request-form.php:29
+msgid "What do you need?"
+msgstr ""
+
+#: templates/quotes/request-form.php:32
+msgid "Sizes, materials, finishes, the machine it goes in — anything you know."
+msgstr ""
+
+#: templates/quotes/request-form.php:39
+msgid "Yours or someone else’s — we will work out what it matches."
+msgstr ""
+
+#: templates/quotes/request-form.php:43
+msgid "How many?"
+msgstr ""
+
+#: templates/quotes/request-form.php:47
+msgid "Add to my quote request"
+msgstr ""
+
+#. translators: 1: number of lines gathered so far, 2: opening link tag, 3: closing link tag.
+#: templates/quotes/request-form.php:55
+#, php-format
+msgid "You have %1$d line ready to send. %2$sReview and send it%3$s"
+msgid_plural "You have %1$d lines ready to send. %2$sReview and send them%3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: a company name.
+#: templates/reps/banner.php:24
+#, php-format
+msgid "You are ordering on behalf of %s"
+msgstr ""
+
+#: templates/reps/banner.php:31
+msgid "Change customer"
+msgstr ""
+
+#: templates/reps/switcher.php:48
+msgid "Currently ordering for"
+msgstr ""
+
+#: templates/reps/switcher.php:54
+msgid "Order for them"
+msgstr ""
+
+#. translators: %s: a company name.
+#: templates/reps/switcher.php:70
+#, php-format
+msgid "You are ordering for %s"
+msgstr ""
+
+#: templates/reps/switcher.php:77
+msgid "Prices, quotes and credit are theirs. Every order you place will record your name alongside the company’s."
+msgstr ""
+
+#: templates/reps/switcher.php:81
+msgid "Start ordering"
+msgstr ""
+
+#: templates/reps/switcher.php:86
+msgid "Stop ordering for them"
+msgstr ""
+
+#: templates/reps/switcher.php:93
+msgid "What you can and cannot do"
+msgstr ""
+
+#: templates/reps/switcher.php:97
+msgid "While ordering for a customer you can"
+msgstr ""
+
+#: templates/reps/switcher.php:106
+msgid "You still cannot"
+msgstr ""
+
+#: templates/reps/switcher.php:113
+msgid "Switching lets you buy for a customer. It never gives you their account management."
+msgstr ""
+
+#: templates/reps/switcher.php:120
+msgid "Find a customer"
+msgstr ""
+
+#: templates/reps/switcher.php:129
+msgid "Company name…"
+msgstr ""
+
+#: templates/reps/switcher.php:130
+msgid "Search"
+msgstr ""
+
+#: templates/reps/switcher.php:135
+msgid "No active company matches that."
+msgstr ""
+
+#: templates/reps/switcher.php:148
+msgid "Recently ordered for"
+msgstr ""

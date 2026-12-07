@@ -1,0 +1,113 @@
+/**
+ * OFB Core — Companies, wp-admin.
+ *
+ * Sits on top of the core admin styles rather than replacing them, so the
+ * screens keep looking like WordPress after a core release changes something.
+ */
+
+.ofbcore-admin .ofbcore-card {
+	max-width: 46rem;
+	padding: 0 1rem 1rem;
+	margin-block-end: 1.5rem;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.ofbcore-admin .ofbcore-inline-form {
+	display: inline;
+	margin: 0;
+}
+
+.ofbcore-admin .ofbcore-members__actions {
+	white-space: nowrap;
+}
+
+.ofbcore-admin .ofbcore-members__actions .button-link.delete {
+	color: #b32d2e;
+}
+
+.ofbcore-admin .ofbcore-status {
+	display: inline-block;
+	padding: 2px 8px;
+	font-size: 12px;
+	line-height: 1.6;
+	border-radius: 10px;
+	background: #f0f0f1;
+}
+
+.ofbcore-admin .ofbcore-status--active {
+	background: #edfaef;
+	color: #00713c;
+}
+
+.ofbcore-admin .ofbcore-status--pending {
+	background: #fcf9e8;
+	color: #8a6100;
+}
+
+.ofbcore-admin .ofbcore-status--suspended {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+.ofbcore-admin .ofbcore-muted {
+	color: #646970;
+}
+
+.ofbcore-admin .ofbcore-permission-grid th[scope="row"] {
+	width: 40%;
+	font-weight: 400;
+}
+
+.ofbcore-settings .ofbcore-permission-grid > thead > tr > th:first-child,
+.ofbcore-settings .ofbcore-permission-grid > tbody > tr > th[scope="row"] {
+	padding-inline-start: 16px;
+}
+
+.ofbcore-admin .ofbcore-permission-grid input[disabled] {
+	cursor: not-allowed;
+}
+
+.ofbcore-admin .ofbcore-repeater__item {
+	padding: 0 1rem;
+	margin-block-end: 1rem;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.ofbcore-admin .ofbcore-repeater__item .form-table th {
+	width: 12rem;
+	padding-block: 8px;
+}
+
+.ofbcore-admin .ofbcore-repeater__item .form-table td {
+	padding-block: 8px;
+}
+
+.ofbcore-admin .ofbcore-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect( 0, 0, 0, 0 );
+	white-space: nowrap;
+	border: 0;
+}
+
+.ofbcore-admin .ofbcore-csv-sample {
+	max-width: 100%;
+	padding: 1rem;
+	overflow-x: auto;
+	font-size: 12px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.ofbcore-admin .ofbcore-price-rule-form h2 {
+	margin-block-start: 1.5rem;
+}

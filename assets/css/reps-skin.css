@@ -1,0 +1,60 @@
+/**
+ * OFB Core — Rep ordering, skin.
+ *
+ * Every visual opinion this module holds, except the acting banner's
+ * visibility floor — see the note in reps.css for why that one stays
+ * structural. Properties come from ofb-core-skin.css; no fallbacks here.
+ */
+
+.ofbcore-acting-banner {
+	color: var( --ofbcore-color-notice-text, var( --ofbcore-color-text ) );
+	background: var( --ofbcore-color-notice-bg, #f5e6ab );
+	border-block-end-color: var( --ofbcore-color-warning );
+}
+
+.ofbcore-acting-banner__actions button {
+	border-radius: var( --ofbcore-radius );
+}
+
+.ofbcore-acting-banner__actions button:hover,
+.ofbcore-acting-banner__actions button:focus {
+	color: var( --ofbcore-color-accent-contrast );
+	background: var( --ofbcore-color-warning );
+	border-color: var( --ofbcore-color-warning );
+}
+
+/* The switcher screen. */
+
+.ofbcore-rep-switcher__acting {
+	border-inline-start: 4px solid var( --ofbcore-color-warning );
+}
+
+.ofbcore-rep-switcher__item {
+	border-block-start: 1px solid var( --ofbcore-color-border );
+}
+
+.ofbcore-rep-switcher__item:first-child {
+	border-block-start: 0;
+}
+
+.ofbcore-rep-switcher__current {
+	color: var( --ofbcore-color-warning );
+}
+
+.ofbcore-rep-switcher__cannot {
+	color: var( --ofbcore-color-text-muted );
+}
+
+/*
+ * The attribution block on the admin order screen.
+ *
+ * This one rule keeps its fallbacks. Everything above renders on the
+ * storefront, where ofb-core-skin.css has defined the properties; this renders
+ * in wp-admin, where that file is not loaded at all, so without a fallback the
+ * block would come out unstyled.
+ */
+
+.ofbcore-attribution {
+	background: var( --ofbcore-color-surface-sunken, #f6f7f7 );
+	border-inline-start: 3px solid var( --ofbcore-color-accent, #2271b1 );
+}

@@ -1,0 +1,101 @@
+/**
+ * OFB Core — skin.
+ *
+ * Every visual opinion the plugin holds, and nothing a feature depends on to
+ * work. A theme that wants to style OFB Core itself removes this file entirely:
+ *
+ *     add_filter( 'ofbcore_enqueue_skin', '__return_false' );
+ *
+ * …or unticks "Load OFB Core's own styles" in Settings. Either way the
+ * structural stylesheet stays, so nothing breaks.
+ *
+ * Themes that want to keep the skin but re-tune it override the custom
+ * properties below rather than fighting selector specificity.
+ */
+
+/*
+ * Colour follows the THEME, not the operating system.
+ *
+ * This block used to carry a `prefers-color-scheme: dark` override, which was
+ * wrong: most themes are light and do not follow the OS at all, so a visitor
+ * whose machine was in dark mode got dark OFB Core panels sitting on a white
+ * page. The plugin was the only dark thing on screen and it looked broken.
+ *
+ * `light-dark()` resolves against the document's own `color-scheme`, which is
+ * how a theme declares that it is dark. A theme that says nothing gets the
+ * light values whatever the OS is doing — the right default, because that
+ * theme is light. A theme that sets `color-scheme: dark` gets the dark values
+ * without having to redefine a single property.
+ *
+ * Each property is declared twice on purpose. A browser too old for
+ * `light-dark()` drops the second declaration and keeps the plain light value,
+ * which is the same answer the vast majority of sites want anyway.
+ */
+:root {
+	/* Colour. */
+	--ofbcore-color-text: #1d2327;
+	--ofbcore-color-text: light-dark( #1d2327, #f0f0f1 );
+	--ofbcore-color-text-muted: #646970;
+	--ofbcore-color-text-muted: light-dark( #646970, #a7aaad );
+	--ofbcore-color-surface: #ffffff;
+	--ofbcore-color-surface: light-dark( #ffffff, #1d2327 );
+	--ofbcore-color-surface-sunken: #f6f7f7;
+	--ofbcore-color-surface-sunken: light-dark( #f6f7f7, #23282d );
+	--ofbcore-color-border: #dcdcde;
+	--ofbcore-color-border: light-dark( #dcdcde, #3c434a );
+	--ofbcore-color-accent: #2271b1;
+	--ofbcore-color-accent: light-dark( #2271b1, #72aee6 );
+	--ofbcore-color-accent-contrast: #ffffff;
+	--ofbcore-color-accent-contrast: light-dark( #ffffff, #101517 );
+	--ofbcore-color-success: #00713c;
+	--ofbcore-color-warning: #8a6100;
+	--ofbcore-color-danger: #b32d2e;
+
+	/* Type. */
+	--ofbcore-font-family: inherit;
+	--ofbcore-font-size: 1rem;
+	--ofbcore-line-height: 1.5;
+
+	/* Space and shape. */
+	--ofbcore-radius: 4px;
+	--ofbcore-border-width: 1px;
+	--ofbcore-space: 1rem;
+}
+
+.ofbcore-panel {
+	padding: var( --ofbcore-space );
+	color: var( --ofbcore-color-text );
+	background: var( --ofbcore-color-surface );
+	border: var( --ofbcore-border-width ) solid var( --ofbcore-color-border );
+	border-radius: var( --ofbcore-radius );
+}
+
+.ofbcore-notice {
+	padding: calc( var( --ofbcore-space ) * 0.75 ) var( --ofbcore-space );
+	border-inline-start: 3px solid var( --ofbcore-color-accent );
+	background: var( --ofbcore-color-surface-sunken );
+	border-radius: var( --ofbcore-radius );
+}
+
+.ofbcore-notice--success {
+	border-inline-start-color: var( --ofbcore-color-success );
+}
+
+.ofbcore-notice--warning {
+	border-inline-start-color: var( --ofbcore-color-warning );
+}
+
+.ofbcore-notice--danger {
+	border-inline-start-color: var( --ofbcore-color-danger );
+}
+
+.ofbcore-muted {
+	color: var( --ofbcore-color-text-muted );
+}
+
+.ofbcore-table th,
+.ofbcore-table td {
+	padding: calc( var( --ofbcore-space ) * 0.5 );
+	text-align: start;
+	border-block-end: var( --ofbcore-border-width ) solid var( --ofbcore-color-border );
+}

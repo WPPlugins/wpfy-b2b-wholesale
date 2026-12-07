@@ -1,0 +1,56 @@
+/**
+ * OFB Core — Bulk order, structure.
+ *
+ * Layout and state only. The colours live in bulk-order-skin.css, which is
+ * dropped when the skin is switched off.
+ */
+
+.ofbcore-bulk-order {
+	--ofbcore-stack-gap: 1.5rem;
+}
+
+.ofbcore-bulk-order__upload h3,
+.ofbcore-bulk-order__summary h3 {
+	margin-block-start: 0;
+}
+
+.ofbcore-bulk-order__table td,
+.ofbcore-bulk-order__table th {
+	vertical-align: top;
+}
+
+.ofbcore-bulk-order__table input[type="text"] {
+	width: 100%;
+	min-width: 9rem;
+}
+
+.ofbcore-bulk-order__table input[type="number"] {
+	width: 6rem;
+}
+
+.ofbcore-bulk-order__row [data-ofbcore-name] strong {
+	display: block;
+}
+
+.ofbcore-bulk-order__reason {
+	display: block;
+	font-size: 0.9em;
+}
+
+/*
+ * The transparent border stays in the structural file: it reserves the space
+ * the hover state colours in, so the button does not shift when pointed at.
+ */
+.ofbcore-bulk-order__remove {
+	padding: 0.1rem 0.5rem;
+	font-size: 1.1em;
+	line-height: 1.4;
+	background: none;
+	border: 1px solid transparent;
+	cursor: pointer;
+}
+
+.ofbcore-bulk-order__rejected {
+	margin-block: 0.5rem 0;
+	padding-inline-start: 1.2rem;
+}

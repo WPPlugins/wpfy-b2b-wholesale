@@ -1,0 +1,78 @@
+/**
+ * OFB Core — Quotes, storefront.
+ *
+ * Layout and state only. The colours and borders live in quotes-skin.css,
+ * which is dropped when the skin is switched off.
+ */
+
+.ofbcore-quote-basket,
+.ofbcore-quote,
+.ofbcore-my-quotes,
+.ofbcore-quote-request {
+	--ofbcore-stack-gap: 1.5rem;
+}
+
+.ofbcore-add-to-quote {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	align-items: center;
+	margin-block: 0.5rem;
+}
+
+.ofbcore-add-to-quote__qty {
+	width: 5.5rem;
+}
+
+.ofbcore-add-to-quote__hint {
+	flex-basis: 100%;
+	font-size: 0.9em;
+}
+
+.ofbcore-basket-link {
+	display: inline-flex;
+	gap: 0.4rem;
+	align-items: center;
+}
+
+.ofbcore-basket-link__count {
+	display: inline-flex;
+	min-width: 1.5rem;
+	height: 1.5rem;
+	padding-inline: 0.4rem;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.8em;
+	line-height: 1;
+}
+
+.ofbcore-quote__header h2 {
+	margin-block-end: 0.25rem;
+}
+
+.ofbcore-quote__table td,
+.ofbcore-quote__table th {
+	vertical-align: top;
+}
+
+.ofbcore-quote__decision form + form {
+	margin-block-start: 1rem;
+	padding-block-start: 1rem;
+}
+
+.ofbcore-quote-basket__table input[type="number"] {
+	width: 6rem;
+}
+
+.ofbcore-quote-request .ofbcore-field,
+.ofbcore-quote__claim .ofbcore-field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	max-width: 32rem;
+}
+
+.ofbcore-quote-request label,
+.ofbcore-quote__claim label {
+	font-weight: 600;
+}

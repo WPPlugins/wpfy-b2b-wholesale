@@ -1,0 +1,16 @@
+/**
+ * OFB Core — Companies, skin.
+ *
+ * Every visual opinion this module holds on the storefront. Dropped entirely
+ * when "Load OFB Core's own styles" is unticked, leaving companies.css to
+ * carry layout alone. Properties come from ofb-core-skin.css; no fallbacks
+ * here on purpose.
+ */
+
+.ofbcore-button--danger {
+	--ofbcore-color-accent: var( --ofbcore-color-danger );
+}
+
+.ofbcore-price-hidden {
+	color: var( --ofbcore-color-text-muted );
+}

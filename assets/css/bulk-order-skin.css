@@ -1,0 +1,45 @@
+/**
+ * OFB Core — Bulk order, skin.
+ *
+ * Every visual opinion this module holds. Dropped entirely when "Load OFB
+ * Core's own styles" is unticked, leaving bulk-order.css to carry layout
+ * alone. Properties come from ofb-core-skin.css; no fallbacks here on purpose.
+ */
+
+.ofbcore-bulk-order__reason {
+	color: var( --ofbcore-color-text-muted );
+}
+
+.ofbcore-bulk-order__row--error .ofbcore-bulk-order__reason {
+	color: var( --ofbcore-color-danger );
+}
+
+/*
+ * A quoted row is not an error and must not read as one — it is a line going
+ * somewhere else on purpose, so it takes the same warning colour a quote
+ * carries everywhere else rather than the danger colour.
+ */
+.ofbcore-bulk-order__row--quote .ofbcore-bulk-order__reason {
+	color: var( --ofbcore-color-warning );
+}
+
+.ofbcore-bulk-order__row--error input[type="text"] {
+	border-color: var( --ofbcore-color-danger );
+}
+
+.ofbcore-bulk-order__remove {
+	color: var( --ofbcore-color-text-muted );
+	border-radius: var( --ofbcore-radius );
+}
+
+.ofbcore-bulk-order__remove:hover,
+.ofbcore-bulk-order__remove:focus {
+	color: var( --ofbcore-color-danger );
+	border-color: currentColor;
+}
+
+/* Where a line ended up, in the same vocabulary quote statuses already use. */
+
+.ofbcore-bulk-order__where--cart     { color: var( --ofbcore-color-success ); }
+.ofbcore-bulk-order__where--quote    { color: var( --ofbcore-color-warning ); }
+.ofbcore-bulk-order__where--rejected { color: var( --ofbcore-color-danger ); }

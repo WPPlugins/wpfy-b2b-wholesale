@@ -1,0 +1,124 @@
+/**
+ * OFB Core — Companies, storefront.
+ *
+ * Layout and state only. The two visual rules this module owns live in
+ * companies-skin.css, which is dropped when the skin is switched off.
+ */
+
+.ofbcore-my-company {
+	--ofbcore-stack-gap: 2rem;
+}
+
+.ofbcore-company-details__name {
+	margin-block-start: 0;
+}
+
+.ofbcore-company-details__list {
+	display: grid;
+	grid-template-columns: minmax( 8rem, max-content ) 1fr;
+	gap: 0.5rem 1.5rem;
+	margin: 0;
+}
+
+.ofbcore-company-details__list dt {
+	font-weight: 600;
+}
+
+.ofbcore-company-details__list dd {
+	margin: 0;
+}
+
+.ofbcore-company-members__table th,
+.ofbcore-company-members__table td {
+	vertical-align: top;
+}
+
+.ofbcore-company-members__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	align-items: start;
+}
+
+.ofbcore-company-members__actions form {
+	margin: 0;
+}
+
+.ofbcore-invite__form .ofbcore-field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	max-width: 24rem;
+}
+
+.ofbcore-invite__form label {
+	font-weight: 600;
+}
+
+/* Below roughly a phone's width the members table stops being a table. */
+@media ( max-width: 40em ) {
+
+	.ofbcore-company-details__list {
+		grid-template-columns: 1fr;
+		gap: 0.25rem;
+	}
+
+	.ofbcore-company-details__list dd {
+		margin-block-end: 0.75rem;
+	}
+}
+
+/*
+ * Registration: the company fields only apply to the company path, so they are
+ * hidden until that radio is chosen. Done with CSS rather than script so the
+ * form degrades to "everything visible" rather than "nothing visible" when
+ * JavaScript is unavailable — the server validates either way.
+ */
+
+.ofbcore-customer-type {
+	padding: 0;
+	margin: 0 0 1rem;
+	border: 0;
+}
+
+.ofbcore-customer-type legend {
+	padding: 0;
+	margin-block-end: 0.5rem;
+	font-weight: 600;
+}
+
+.ofbcore-customer-type__option {
+	margin: 0 0 0.25rem;
+}
+
+.ofbcore-customer-type:has( input[value="individual"]:checked ) ~ .ofbcore-company-fields {
+	display: none;
+}
+
+.ofbcore-account-notice {
+	margin: 0 auto 1rem;
+	max-width: var( --ofbcore-notice-max-width, 72rem );
+}
+
+/* Pricing. */
+
+.ofbcore-price-hidden {
+	font-size: 0.95em;
+}
+
+.ofbcore-price-hidden__link {
+	text-decoration: underline;
+}
+
+.ofbcore-volume-tiers {
+	margin-block: 1rem;
+}
+
+.ofbcore-volume-tiers__heading {
+	margin-block-end: 0.5rem;
+	font-size: 1em;
+}
+
+.ofbcore-volume-tiers__table {
+	max-width: 22rem;
+}
